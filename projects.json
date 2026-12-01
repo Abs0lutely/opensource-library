@@ -88,76 +88,167 @@
     "repo": "atuinsh/atuin",
     "description": "终端历史管理",
     "category": "开发",
-    "first_seen": null
+    "first_seen": "2026-11-27"
   },
   {
     "name": "UniGetUI",
     "repo": "Devolutions/UniGetUI",
     "description": "软件包管理界面",
     "category": "Windows",
-    "first_seen": null
+    "first_seen": "2026-11-27"
   },
   {
     "name": "FastMCP",
     "repo": "PrefectHQ/fastmcp",
     "description": "MCP服务开发",
     "category": "AI",
-    "first_seen": null
+    "first_seen": "2026-11-18"
   },
   {
     "name": "Windmill",
     "repo": "windmill-labs/windmill",
     "description": "脚本自动化工作流",
     "category": "自动化",
-    "first_seen": null
+    "first_seen": "2026-11-27"
   },
   {
     "name": "Granian",
     "repo": "emmett-framework/granian",
     "description": "Python应用服务器",
     "category": "Python",
-    "first_seen": null
+    "first_seen": "2026-11-18"
   },
   {
     "name": "Stirling-PDF",
     "repo": "Stirling-Tools/Stirling-PDF",
     "description": "PDF工具箱",
     "category": "文档",
-    "first_seen": null
+    "first_seen": "2026-11-27"
   },
   {
     "name": "Serena",
     "repo": "oraios/serena",
     "description": "Agent符号级代码理解",
     "category": "AI",
-    "first_seen": null
+    "first_seen": "2026-11-26"
   },
   {
     "name": "Wox",
     "repo": "Wox-launcher/Wox",
     "description": "桌面快捷启动",
     "category": "Windows",
-    "first_seen": null
+    "first_seen": "2026-11-26"
   },
   {
     "name": "prek",
     "repo": "j178/prek",
     "description": "Git提交前检查",
     "category": "开发",
-    "first_seen": null
+    "first_seen": "2026-11-26"
   },
   {
     "name": "ty",
     "repo": "astral-sh/ty",
     "description": "Python类型检查",
     "category": "Python",
-    "first_seen": null
+    "first_seen": "2026-11-18"
   },
   {
     "name": "MCP Inspector",
     "repo": "modelcontextprotocol/inspector",
     "description": "MCP调试",
     "category": "AI",
-    "first_seen": null
+    "first_seen": "2026-11-27"
+  },
+  {
+    "name": "Dagu",
+    "repo": "dagucloud/dagu",
+    "description": "轻量级工作流调度",
+    "category": "自动化",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "mise",
+    "repo": "jdx/mise",
+    "description": "开发工具版本与环境管理",
+    "category": "开发",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "agentevals",
+    "repo": "agentevals-dev/agentevals",
+    "description": "Agent评估工具",
+    "category": "AI",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "Docling",
+    "repo": "docling-project/docling",
+    "description": "文档解析与结构化转换",
+    "category": "文档",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "Harlequin",
+    "repo": "tconbeer/harlequin",
+    "description": "终端SQL客户端",
+    "category": "开发",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "htop-win",
+    "repo": "faratech/htop-win",
+    "description": "Windows进程监控",
+    "category": "Windows",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "SKM",
+    "repo": "reorx/skm",
+    "description": "SSH密钥管理",
+    "category": "开发",
+    "first_seen": "2026-11-11"
+  },
+  {
+    "name": "marimo",
+    "repo": "marimo-team/marimo",
+    "description": "响应式Python笔记本",
+    "category": "Python",
+    "first_seen": "2026-11-17"
+  },
+  {
+    "name": "OCRmyPDF",
+    "repo": "ocrmypdf/OCRmyPDF",
+    "description": "为扫描PDF添加可搜索文字层",
+    "category": "文档",
+    "first_seen": "2026-11-17"
+  },
+  {
+    "name": "just",
+    "repo": "casey/just",
+    "description": "命令任务运行器",
+    "category": "开发",
+    "first_seen": "2026-11-17"
+  },
+  {
+    "name": "Worktrunk",
+    "repo": "max-sixty/worktrunk",
+    "description": "Git worktree管理",
+    "category": "开发",
+    "first_seen": "2026-11-18"
+  },
+  {
+    "name": "Scrapling",
+    "repo": "D4Vinci/Scrapling",
+    "description": "自适应网页抓取",
+    "category": "Python",
+    "first_seen": "2026-11-18"
+  },
+  {
+    "name": "Pi",
+    "repo": "earendil-works/pi",
+    "description": "AI编程Agent工具",
+    "category": "AI",
+    "first_seen": "2026-11-26"
   }
 ]
