@@ -4,251 +4,644 @@
     "repo": "qarmin/czkawka",
     "description": "重复文件检测与磁盘清理",
     "category": "Windows",
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "overview": "扫描文件夹寻找重复文件、相似图片及其他可清理内容，帮助释放磁盘空间。",
+    "features": [
+      "重复文件识别",
+      "相似图片查找",
+      "筛选扫描范围"
+    ],
+    "use_cases": [
+      "整理下载目录中的重复压缩包",
+      "清理多次备份的照片"
+    ],
+    "requirements": "桌面用户；删除前人工核对结果"
   },
   {
     "name": "LLM",
     "repo": "simonw/llm",
     "description": "命令行调用大语言模型",
     "category": "AI",
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "overview": "通过统一命令行接口向语言模型发送提示词，并通过插件扩展模型支持。",
+    "features": [
+      "模型调用",
+      "对话记录",
+      "脚本集成"
+    ],
+    "use_cases": [
+      "批量总结日志",
+      "在终端分析代码或文本"
+    ],
+    "requirements": "需要 Python 或相应安装方式；部分模型需要 API 密钥"
   },
   {
     "name": "CopyQ",
     "repo": "hluk/CopyQ",
     "description": "可编程剪贴板管理",
     "category": "Windows",
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "overview": "保存剪贴板历史并提供搜索、编辑和脚本化操作。",
+    "features": [
+      "历史搜索",
+      "剪贴板管理",
+      "自动化脚本"
+    ],
+    "use_cases": [
+      "找回之前复制的命令",
+      "管理重复使用的文本片段"
+    ],
+    "requirements": "桌面用户；注意敏感剪贴板内容"
   },
   {
     "name": "Paperless-ngx",
     "repo": "paperless-ngx/paperless-ngx",
     "description": "文档归档与全文搜索",
     "category": "文档",
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "overview": "将扫描件和电子文档集中归档，借助 OCR 与元数据实现检索。",
+    "features": [
+      "文档导入",
+      "OCR",
+      "标签与归档"
+    ],
+    "use_cases": [
+      "整理课程资料、发票和合同",
+      "搜索扫描件中的文字"
+    ],
+    "requirements": "通常需要自托管环境和存储空间"
   },
   {
     "name": "alive-progress",
     "repo": "rsalmei/alive-progress",
     "description": "命令行进度条",
     "category": "Python",
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "overview": "为 Python 长时间运行的任务提供动态进度反馈。",
+    "features": [
+      "进度条",
+      "处理速率",
+      "终端反馈"
+    ],
+    "use_cases": [
+      "批量转换 PDF 时显示进度",
+      "监控文件处理脚本"
+    ],
+    "requirements": "Python 开发者"
   },
   {
     "name": "pytest",
     "repo": "pytest-dev/pytest",
     "description": "自动化测试",
     "category": "Python",
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "overview": "使用简洁的 Python 测试函数验证程序行为，支持夹具和参数化。",
+    "features": [
+      "断言测试",
+      "fixture",
+      "参数化测试"
+    ],
+    "use_cases": [
+      "检查 Flask 接口",
+      "验证批量转换工具的边界情况"
+    ],
+    "requirements": "需要 Python 基础"
   },
   {
     "name": "magicgui",
     "repo": "pyapp-kit/magicgui",
     "description": "Python函数生成GUI",
     "category": "Python",
-    "first_seen": "2026-11-30"
+    "first_seen": "2026-11-30",
+    "overview": "把带类型注解的 Python 函数转换为可操作的图形界面控件。",
+    "features": [
+      "自动生成控件",
+      "参数输入",
+      "Qt 集成"
+    ],
+    "use_cases": [
+      "为 PDF 拆分脚本添加窗口",
+      "封装科研计算函数"
+    ],
+    "requirements": "需要 Python 和兼容 GUI 后端"
   },
   {
     "name": "PyMuPDF",
     "repo": "pymupdf/PyMuPDF",
     "description": "PDF提取与拆分",
     "category": "文档",
-    "first_seen": "2026-11-30"
+    "first_seen": "2026-11-30",
+    "overview": "通过 Python 读取、渲染和修改 PDF 等文档。",
+    "features": [
+      "文本提取",
+      "页面渲染",
+      "合并拆分"
+    ],
+    "use_cases": [
+      "按页拆分教材",
+      "比较 MinerU 输出与原 PDF",
+      "生成页面预览"
+    ],
+    "requirements": "需要 Python；扫描件识别可能需要 OCR"
   },
   {
     "name": "Lazygit",
     "repo": "jesseduffield/lazygit",
     "description": "终端Git界面",
     "category": "开发",
-    "first_seen": "2026-11-30"
+    "first_seen": "2026-11-30",
+    "overview": "在终端以交互式面板操作 Git，降低记忆命令的负担。",
+    "features": [
+      "暂存",
+      "提交",
+      "分支与差异查看"
+    ],
+    "use_cases": [
+      "管理个人 GitHub 仓库",
+      "交互选择需要提交的文件"
+    ],
+    "requirements": "需要 Git 基础"
   },
   {
     "name": "ActivityWatch",
     "repo": "ActivityWatch/activitywatch",
     "description": "电脑活动时间统计",
     "category": "Windows",
-    "first_seen": "2026-11-30"
+    "first_seen": "2026-11-30",
+    "overview": "记录应用和窗口使用时间，帮助了解自己的电脑使用习惯。",
+    "features": [
+      "活动记录",
+      "时间统计",
+      "可视化"
+    ],
+    "use_cases": [
+      "分析学习与娱乐时间",
+      "识别效率瓶颈"
+    ],
+    "requirements": "注意本地记录可能涉及隐私"
   },
   {
     "name": "Ruff",
     "repo": "astral-sh/ruff",
     "description": "Python检查与格式化",
     "category": "Python",
-    "first_seen": "2026-11-30"
+    "first_seen": "2026-11-30",
+    "overview": "以高性能工具统一执行 Python 代码检查和格式化。",
+    "features": [
+      "lint",
+      "自动修复",
+      "格式化"
+    ],
+    "use_cases": [
+      "整理旧脚本",
+      "在提交前检查 Python 项目"
+    ],
+    "requirements": "需要 Python 项目基础"
   },
   {
     "name": "psygnal",
     "repo": "pyapp-kit/psygnal",
     "description": "Python事件通知",
     "category": "Python",
-    "first_seen": "2026-11-30"
+    "first_seen": "2026-11-30",
+    "overview": "为 Python 对象提供信号与回调机制，使组件能够在状态变化时通知其他组件。",
+    "features": [
+      "信号连接",
+      "事件通知",
+      "组件解耦"
+    ],
+    "use_cases": [
+      "在 GUI 中通知进度变化",
+      "让数据处理模块与界面解耦"
+    ],
+    "requirements": "Python 开发者"
   },
   {
     "name": "Atuin",
     "repo": "atuinsh/atuin",
     "description": "终端历史管理",
     "category": "开发",
-    "first_seen": "2026-11-27"
+    "first_seen": "2026-11-27",
+    "overview": "增强 shell 命令历史的检索体验，并可按配置同步历史。",
+    "features": [
+      "历史搜索",
+      "上下文记录",
+      "同步"
+    ],
+    "use_cases": [
+      "找回曾执行的 Conda 或 Git 命令",
+      "跨终端查找历史"
+    ],
+    "requirements": "需要受支持的 shell；注意历史中的密钥"
   },
   {
     "name": "UniGetUI",
     "repo": "Devolutions/UniGetUI",
     "description": "软件包管理界面",
     "category": "Windows",
-    "first_seen": "2026-11-27"
+    "first_seen": "2026-11-27",
+    "overview": "将多种 Windows 包管理工具集中到图形界面，便于安装和更新应用。",
+    "features": [
+      "软件搜索",
+      "更新管理",
+      "包管理器集成"
+    ],
+    "use_cases": [
+      "集中更新开发工具",
+      "减少手动寻找安装包"
+    ],
+    "requirements": "Windows 用户"
   },
   {
     "name": "FastMCP",
     "repo": "PrefectHQ/fastmcp",
     "description": "MCP服务开发",
     "category": "AI",
-    "first_seen": "2026-11-18"
+    "first_seen": "2026-11-18",
+    "overview": "使用 Python 构建 MCP 服务，使 AI 客户端能够调用自定义工具和资源。",
+    "features": [
+      "工具定义",
+      "资源暴露",
+      "MCP 服务"
+    ],
+    "use_cases": [
+      "让 Agent 调用本地 PDF 处理函数",
+      "接入已有脚本"
+    ],
+    "requirements": "需要 Python 和 MCP 客户端"
   },
   {
     "name": "Windmill",
     "repo": "windmill-labs/windmill",
     "description": "脚本自动化工作流",
     "category": "自动化",
-    "first_seen": "2026-11-27"
+    "first_seen": "2026-11-27",
+    "overview": "将脚本、任务与工作流组织为可调度和可管理的自动化服务。",
+    "features": [
+      "任务调度",
+      "工作流",
+      "运行记录"
+    ],
+    "use_cases": [
+      "定期处理文件",
+      "运行数据同步脚本"
+    ],
+    "requirements": "通常需要部署服务"
   },
   {
     "name": "Granian",
     "repo": "emmett-framework/granian",
     "description": "Python应用服务器",
     "category": "Python",
-    "first_seen": "2026-11-18"
+    "first_seen": "2026-11-18",
+    "overview": "为 Python Web 应用提供基于 Rust 实现的服务器运行环境。",
+    "features": [
+      "ASGI/WSGI 服务",
+      "并发处理"
+    ],
+    "use_cases": [
+      "部署 Flask 或 ASGI 应用",
+      "比较服务器性能"
+    ],
+    "requirements": "需要 Python Web 开发基础"
   },
   {
     "name": "Stirling-PDF",
     "repo": "Stirling-Tools/Stirling-PDF",
     "description": "PDF工具箱",
     "category": "文档",
-    "first_seen": "2026-11-27"
+    "first_seen": "2026-11-27",
+    "overview": "提供浏览器访问的 PDF 操作工具集合，可自行部署。",
+    "features": [
+      "合并拆分",
+      "转换",
+      "页面操作"
+    ],
+    "use_cases": [
+      "处理课程 PDF",
+      "批量整理扫描资料"
+    ],
+    "requirements": "通常需要本地或服务器部署"
   },
   {
     "name": "Serena",
     "repo": "oraios/serena",
     "description": "Agent符号级代码理解",
     "category": "AI",
-    "first_seen": "2026-11-26"
+    "first_seen": "2026-11-26",
+    "overview": "为编码 Agent 提供代码符号级检索和编辑能力，减少仅靠全文搜索的局限。",
+    "features": [
+      "符号定位",
+      "引用分析",
+      "代码编辑"
+    ],
+    "use_cases": [
+      "理解大型 Python 项目",
+      "定位函数调用关系"
+    ],
+    "requirements": "需要兼容语言环境及 Agent 集成"
   },
   {
     "name": "Wox",
     "repo": "Wox-launcher/Wox",
     "description": "桌面快捷启动",
     "category": "Windows",
-    "first_seen": "2026-11-26"
+    "first_seen": "2026-11-26",
+    "overview": "通过快捷键打开搜索框，快速查找和启动应用或执行插件操作。",
+    "features": [
+      "应用启动",
+      "搜索",
+      "插件"
+    ],
+    "use_cases": [
+      "快速打开开发工具",
+      "减少桌面快捷方式"
+    ],
+    "requirements": "桌面用户；按版本确认插件兼容性"
   },
   {
     "name": "prek",
     "repo": "j178/prek",
     "description": "Git提交前检查",
     "category": "开发",
-    "first_seen": "2026-11-26"
+    "first_seen": "2026-11-26",
+    "overview": "作为 pre-commit 的替代实现，管理 Git 提交前的自动检查。",
+    "features": [
+      "运行 hooks",
+      "配置复用",
+      "提交前检查"
+    ],
+    "use_cases": [
+      "提交前自动格式化代码",
+      "检查仓库文件"
+    ],
+    "requirements": "需要 Git 仓库和 hooks 配置"
   },
   {
     "name": "ty",
     "repo": "astral-sh/ty",
     "description": "Python类型检查",
     "category": "Python",
-    "first_seen": "2026-11-18"
+    "first_seen": "2026-11-18",
+    "overview": "对 Python 类型注解进行静态分析，帮助提前发现类型不匹配。",
+    "features": [
+      "类型检查",
+      "诊断",
+      "编辑器集成"
+    ],
+    "use_cases": [
+      "检查 Flask 业务代码",
+      "维护大型 Python 脚本"
+    ],
+    "requirements": "需要 Python 类型注解基础"
   },
   {
     "name": "MCP Inspector",
     "repo": "modelcontextprotocol/inspector",
     "description": "MCP调试",
     "category": "AI",
-    "first_seen": "2026-11-27"
+    "first_seen": "2026-11-27",
+    "overview": "为 MCP 服务提供交互式调试界面，便于查看工具和测试调用。",
+    "features": [
+      "连接测试",
+      "工具调用",
+      "协议调试"
+    ],
+    "use_cases": [
+      "检查自己编写的 MCP Server",
+      "排查 Agent 工具参数错误"
+    ],
+    "requirements": "需要可连接的 MCP 服务"
   },
   {
     "name": "Dagu",
     "repo": "dagucloud/dagu",
     "description": "轻量级工作流调度",
     "category": "自动化",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "将命令和任务组织成有依赖关系的工作流，并支持调度与执行记录。",
+    "features": [
+      "任务依赖",
+      "定时执行",
+      "日志"
+    ],
+    "use_cases": [
+      "每天运行备份脚本",
+      "依次执行文件转换和质量检查"
+    ],
+    "requirements": "需要命令行和配置基础"
   },
   {
     "name": "mise",
     "repo": "jdx/mise",
     "description": "开发工具版本与环境管理",
     "category": "开发",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "统一管理开发工具版本、环境变量和项目任务。",
+    "features": [
+      "版本管理",
+      "环境配置",
+      "任务运行"
+    ],
+    "use_cases": [
+      "不同项目采用不同 Python 或 Node 版本",
+      "统一团队环境"
+    ],
+    "requirements": "按操作系统确认工具支持"
   },
   {
     "name": "agentevals",
     "repo": "agentevals-dev/agentevals",
     "description": "Agent评估工具",
     "category": "AI",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "用于 Agent 行为评估的工具，具体接口和指标需以仓库文档为准。",
+    "features": [
+      "评估任务",
+      "结果检查"
+    ],
+    "use_cases": [
+      "比较 Agent 在相同任务上的表现",
+      "检查工具调用结果"
+    ],
+    "requirements": "需要核对项目当前文档和运行依赖"
   },
   {
     "name": "Docling",
     "repo": "docling-project/docling",
     "description": "文档解析与结构化转换",
     "category": "文档",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "将 PDF、Office 等文档解析为结构化内容，适合后续检索与 AI 处理。",
+    "features": [
+      "布局分析",
+      "表格提取",
+      "结构化输出"
+    ],
+    "use_cases": [
+      "对比 MinerU 的解析效果",
+      "构建文档知识库"
+    ],
+    "requirements": "需要 Python；复杂文档需要实测"
   },
   {
     "name": "Harlequin",
     "repo": "tconbeer/harlequin",
     "description": "终端SQL客户端",
     "category": "开发",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "在终端提供交互式 SQL 查询和结果浏览体验。",
+    "features": [
+      "SQL 编辑",
+      "结果表格",
+      "数据库连接"
+    ],
+    "use_cases": [
+      "检查 SQLite 项目数据",
+      "调试后端查询"
+    ],
+    "requirements": "需要 SQL 基础和相应数据库驱动"
   },
   {
     "name": "htop-win",
     "repo": "faratech/htop-win",
     "description": "Windows进程监控",
     "category": "Windows",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "面向 Windows 的进程监控工具，具体支持指标以项目文档为准。",
+    "features": [
+      "进程查看",
+      "资源监控"
+    ],
+    "use_cases": [
+      "排查后台程序占用",
+      "观察批量转换时的资源变化"
+    ],
+    "requirements": "Windows 用户；需确认当前版本兼容性"
   },
   {
     "name": "SKM",
     "repo": "reorx/skm",
     "description": "SSH密钥管理",
     "category": "开发",
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-11-11",
+    "overview": "帮助管理多个 SSH 密钥及其使用场景。",
+    "features": [
+      "密钥管理",
+      "配置辅助"
+    ],
+    "use_cases": [
+      "区分个人与其他 Git SSH 密钥",
+      "整理多服务器身份"
+    ],
+    "requirements": "需要 SSH 基础；保护私钥"
   },
   {
     "name": "marimo",
     "repo": "marimo-team/marimo",
     "description": "响应式Python笔记本",
     "category": "Python",
-    "first_seen": "2026-11-17"
+    "first_seen": "2026-11-17",
+    "overview": "将 Python 笔记本组织为响应式计算界面，变量变化可触发相关单元更新。",
+    "features": [
+      "响应式执行",
+      "交互控件",
+      "数据探索"
+    ],
+    "use_cases": [
+      "制作算法演示",
+      "探索实验数据"
+    ],
+    "requirements": "需要 Python 基础"
   },
   {
     "name": "OCRmyPDF",
     "repo": "ocrmypdf/OCRmyPDF",
     "description": "为扫描PDF添加可搜索文字层",
     "category": "文档",
-    "first_seen": "2026-11-17"
+    "first_seen": "2026-11-17",
+    "overview": "对扫描 PDF 运行 OCR 并添加文字层，使文档可搜索和复制文字。",
+    "features": [
+      "OCR",
+      "可搜索 PDF",
+      "批处理"
+    ],
+    "use_cases": [
+      "处理扫描教材",
+      "为旧文档添加文字层"
+    ],
+    "requirements": "需要 OCR 语言包及相关依赖"
   },
   {
     "name": "just",
     "repo": "casey/just",
     "description": "命令任务运行器",
     "category": "开发",
-    "first_seen": "2026-11-17"
+    "first_seen": "2026-11-17",
+    "overview": "通过 justfile 为项目定义简短、可重复执行的命令。",
+    "features": [
+      "任务别名",
+      "参数",
+      "命令组织"
+    ],
+    "use_cases": [
+      "一键启动 Flask",
+      "统一测试与构建命令"
+    ],
+    "requirements": "需要命令行基础"
   },
   {
     "name": "Worktrunk",
     "repo": "max-sixty/worktrunk",
     "description": "Git worktree管理",
     "category": "开发",
-    "first_seen": "2026-11-18"
+    "first_seen": "2026-11-18",
+    "overview": "帮助管理 Git worktree，以便在同一个仓库并行处理多个分支。",
+    "features": [
+      "工作树创建",
+      "切换",
+      "清理"
+    ],
+    "use_cases": [
+      "同时让多个编码 Agent 处理不同任务",
+      "隔离实验分支"
+    ],
+    "requirements": "需要 Git 基础"
   },
   {
     "name": "Scrapling",
     "repo": "D4Vinci/Scrapling",
     "description": "自适应网页抓取",
     "category": "Python",
-    "first_seen": "2026-11-18"
+    "first_seen": "2026-11-18",
+    "overview": "提供网页抓取与解析能力，并支持适应页面变化的元素定位。",
+    "features": [
+      "网页解析",
+      "元素定位",
+      "抓取"
+    ],
+    "use_cases": [
+      "收集公开项目资料",
+      "提取网页表格"
+    ],
+    "requirements": "需要 Python；遵守网站访问规则"
   },
   {
     "name": "Pi",
     "repo": "earendil-works/pi",
     "description": "AI编程Agent工具",
     "category": "AI",
-    "first_seen": "2026-11-26"
+    "first_seen": "2026-11-26",
+    "overview": "面向终端的 AI 编程 Agent 工具，可通过模型协助代码任务，具体能力以项目文档为准。",
+    "features": [
+      "代码协作",
+      "终端交互",
+      "扩展能力"
+    ],
+    "use_cases": [
+      "分析本地仓库",
+      "辅助修改脚本"
+    ],
+    "requirements": "需要兼容运行环境和模型配置"
   }
 ]
