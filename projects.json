@@ -15,7 +15,9 @@
       "整理下载目录中的重复压缩包",
       "清理多次备份的照片"
     ],
-    "requirements": "桌面用户；删除前人工核对结果"
+    "requirements": "桌面用户；删除前人工核对结果",
+    "report_text": "这不是普通的电脑垃圾清理软件，而是专门分析文件之间关系的工具。它可以查找内容完全相同的重复文件（即使文件名不同）、相似图片和视频、空文件和空文件夹、大体积文件、部分损坏文件以及扩展名与实际类型不匹配的文件。项目提供 GUI、CLI 和基于 Slint 的 Krokiet 客户端。\n\n为什么值得推荐：普通文件管理器只能按名称和大小初步筛选，而 Czkawka 可以利用内容哈希等方式识别重复文件。适合整理重复下载的资料、模型存储目录、照片及项目残留目录，也可通过 CLI 编写自动化清理脚本。\n\n上手成本低：下载对应平台的预编译版本即可。项目已发展多年，具有独立核心库、GUI 和 CLI。首次使用建议只扫描、不自动删除，特别是开发环境、Git 仓库和模型缓存。",
+    "report_source": "2026-12-01 周报脱敏整理"
   },
   {
     "name": "LLM",
@@ -33,7 +35,9 @@
       "批量总结日志",
       "在终端分析代码或文本"
     ],
-    "requirements": "需要 Python 或相应安装方式；部分模型需要 API 密钥"
+    "requirements": "需要 Python 或相应安装方式；部分模型需要 API 密钥",
+    "report_text": "Simon Willison 开发的 CLI 和 Python 库，将大模型能力变成可被其他程序调用的命令行工具，而不是另一个聊天客户端或完整编程 Agent。支持插件接入云端及本地模型、提示词模板、结构化输出、SQLite 对话记录和向量嵌入。\n\n最有价值的地方是让大模型成为普通命令行流水线的一部分。例如安装 uv tool install llm，配置模型后执行 llm \"解释 Python 中的装饰器\"。PowerShell 中可使用 Get-Content error.log -Raw | llm \"分析错误日志\"，或 git diff | llm \"检查潜在问题\"。也可以通过 llm-ollama 插件接入本地模型。\n\n适合批量分析 Markdown、日志、代码差异，以及搭建独立模型代码审查流程。上手成本低至中等，需要模型 API 或本地推理服务。项目具有完整文档、插件和持久化记录设计。处理私人文件时注意数据流向及本地历史记录。官方文档：https://llm.datasette.io/",
+    "report_source": "2026-12-01 周报脱敏整理"
   },
   {
     "name": "CopyQ",
@@ -51,7 +55,9 @@
       "找回之前复制的命令",
       "管理重复使用的文本片段"
     ],
-    "requirements": "桌面用户；注意敏感剪贴板内容"
+    "requirements": "桌面用户；注意敏感剪贴板内容",
+    "report_text": "相比 Windows 自带的剪贴板历史，CopyQ 更接近可编程的临时资料管理系统。支持历史搜索、图片和富文本保存、标签分类、快捷键、自定义命令、脚本和命令行控制。\n\n可以通过规则将仓库链接归入收藏标签、将报错日志归入调试记录、保存公式与代码片段、固定常用提示词。这些是可配置的应用场景，并非全部开箱即用。\n\nWindows 安装示例：winget install -e --id hluk.CopyQ。上手成本低，脚本功能需要学习。项目已有多年开发历史，最新版本日期未在当期完整核实。注意设置敏感内容排除规则，避免长期保存密码、验证码和 API Key。官方文档：https://copyq.readthedocs.io/",
+    "report_source": "2026-12-01 周报脱敏整理"
   },
   {
     "name": "Paperless-ngx",
@@ -69,7 +75,9 @@
       "整理课程资料、发票和合同",
       "搜索扫描件中的文字"
     ],
-    "requirements": "通常需要自托管环境和存储空间"
+    "requirements": "通常需要自托管环境和存储空间",
+    "report_text": "负责长期保存、分类、索引和查找文档的管理系统。对导入文档执行 OCR、全文索引、标签管理、自动分类，并提供浏览器管理界面及 API。\n\n例如将大量扫描件、教材和其他资料集中归档，之后直接搜索正文关键词，而不必逐个打开 PDF。与 MinerU 的结构化解析、PyMuPDF 的底层文件操作和 OCRmyPDF 的文字层生成不同，它主要负责存储、索引、分类与检索。它不是专门的章节拆分器，也不是开箱即用的 RAG 知识库。\n\n上手成本中高，推荐 Docker Compose 部署，Windows 通常需要 Docker Desktop 或 WSL2。项目具有完整部署文档和 API。官方文档：https://docs.paperless-ngx.com/",
+    "report_source": "2026-12-01 周报脱敏整理"
   },
   {
     "name": "alive-progress",
@@ -87,7 +95,9 @@
       "批量转换 PDF 时显示进度",
       "监控文件处理脚本"
     ],
-    "requirements": "Python 开发者"
+    "requirements": "Python 开发者",
+    "report_text": "Python 批处理脚本经常只有不断刷新的日志，很难知道处理数量、速度和剩余时间。alive-progress 提供动态进度条、实时处理速度、预计剩余时间和动画反馈，也能处理运行过程中输出的普通日志。\n\n安装：uv pip install alive-progress。使用 from alive_progress import alive_bar 导入，在 with alive_bar(100) as bar: 上下文中每完成一个任务调用 bar()。\n\n适合批量解压、PDF 拆分、OCR 结果检查、文件处理及数据清洗。与 tqdm 相比更强调动画和交互反馈。上手成本很低，具有完整使用示例和长期开发历史。它不是任务调度器，需要程序主动更新进度。",
+    "report_source": "2026-12-01 周报脱敏整理"
   },
   {
     "name": "pytest",
@@ -105,7 +115,9 @@
       "检查 Flask 接口",
       "验证批量转换工具的边界情况"
     ],
-    "requirements": "需要 Python 基础"
+    "requirements": "需要 Python 基础",
+    "report_text": "成熟的 Python 自动化测试框架，支持自动发现测试函数、参数化测试、Fixtures、临时文件环境、异常测试和插件生态。\n\nAI 生成的代码即使看起来合理，也可能在特殊输入和边界条件下出现问题。例如 PDF 拆分程序根据下一章起始页计算当前章结束页，可以用参数化测试验证多个输入及预期输出。安装：uv add --dev pytest；运行：uv run pytest -v。\n\n推荐工作流：明确需求与边界条件，编写测试，实施代码修改，再用 Ruff 检查规范、ty 检查类型、pytest 验证实际行为，并进行独立审查。三类工具不能互相替代。上手成本低，成熟度高；全部测试通过不代表程序没有其他问题。官方教程：https://docs.pytest.org/",
+    "report_source": "2026-12-01 周报脱敏整理"
   },
   {
     "name": "magicgui",
