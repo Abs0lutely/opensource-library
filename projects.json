@@ -534,19 +534,21 @@
   {
     "name": "SKM",
     "repo": "reorx/skm",
-    "description": "SSH密钥管理",
+    "description": "AI Agent Skills 安装与管理",
     "category": "开发",
     "first_seen": "2026-11-11",
-    "overview": "帮助管理多个 SSH 密钥及其使用场景。",
+    "overview": "用一份 YAML 配置管理用户级 Skills，将 GitHub 仓库、本地目录或 CLI 输出的技能安装到 Codex、Claude Code 等工具的技能目录。",
     "features": [
-      "密钥管理",
-      "配置辅助"
+      "通过 SKILL.md 识别技能",
+      "从 GitHub、本地目录或 CLI 导入",
+      "为多个 Agent 集中安装、查看和更新技能"
     ],
     "use_cases": [
-      "区分个人与其他 Git SSH 密钥",
-      "整理多服务器身份"
+      "让 Codex 和 Claude Code 共用同一套技能",
+      "用配置文件在换机后恢复常用技能"
     ],
-    "requirements": "需要 SSH 基础；保护私钥"
+    "requirements": "命令行工具，可用 uv tool install skm-cli 安装；只管理用户级技能，不用于项目级目录。",
+    "report_text": "SKM 用来管理 AI Agent 的技能文件，不是 SSH 密钥工具，也不负责判断某个任务该调用哪项技能。\n\n如果多个 Agent 各有一套技能目录，可以在 skills.yaml 中统一记录技能来源，再用 skm install 安装。适合复用同一份自定义 SKILL.md，或在换机后按配置重建技能环境。"
   },
   {
     "name": "marimo",
