@@ -655,5 +655,122 @@
       "辅助修改脚本"
     ],
     "requirements": "需要兼容运行环境和模型配置"
+  },
+  {
+    "name": "MarkItDown",
+    "repo": "microsoft/markitdown",
+    "category": "文档",
+    "description": "将多种文件转换为适合 AI 阅读的 Markdown",
+    "overview": "Python 转换库，保留标题、列表、表格等逻辑结构，而非追求原版排版。",
+    "features": [
+      "PDF 与 Office 转换",
+      "HTML 与结构化文本转换",
+      "CLI 与 Python API"
+    ],
+    "use_cases": [
+      "构建文档知识库",
+      "为批量解析建立对照基线"
+    ],
+    "requirements": "Python 3.10–3.14；pip install \"markitdown[all]\"",
+    "first_seen": "2026-12-02",
+    "report_text": "项目介绍\nPython 转换库，保留标题、列表、表格等逻辑结构，而非追求原版排版。\n\n核心功能\nPDF 与 Office 转换；HTML 与结构化文本转换；CLI 与 Python API\n\n应用场景\n构建文档知识库；为批量解析建立对照基线\n\n上手条件\nPython 3.10–3.14；pip install \"markitdown[all]\"\n\n成熟度与推荐理由\n微软维护的公开项目，文档完整；复杂扫描件不能保证识别质量。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/microsoft/markitdown\n发布记录：https://github.com/microsoft/markitdown/releases"
+  },
+  {
+    "name": "Textual",
+    "repo": "Textualize/textual",
+    "category": "Python",
+    "description": "构建可在终端或浏览器运行的交互界面",
+    "overview": "Python 异步界面框架，以组件、布局和事件组织应用，不必开发传统桌面窗口。",
+    "features": [
+      "表格与树控件",
+      "输入与按钮",
+      "CSS 风格布局",
+      "界面测试"
+    ],
+    "use_cases": [
+      "制作批量文件处理控制台",
+      "开发任务监控面板"
+    ],
+    "requirements": "pip install textual；python -m textual 可体验演示",
+    "first_seen": "2026-12-02",
+    "report_text": "项目介绍\nPython 异步界面框架，以组件、布局和事件组织应用，不必开发传统桌面窗口。\n\n核心功能\n表格与树控件；输入与按钮；CSS 风格布局；界面测试\n\n应用场景\n制作批量文件处理控制台；开发任务监控面板\n\n上手条件\npip install textual；python -m textual 可体验演示\n\n成熟度与推荐理由\n成熟框架，具备示例和测试文档；复杂界面仍需开发。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/Textualize/textual\n发布记录：https://github.com/Textualize/textual/releases"
+  },
+  {
+    "name": "Trogon",
+    "repo": "Textualize/trogon",
+    "category": "开发",
+    "description": "从 Click 命令自动生成终端操作界面",
+    "overview": "读取 Click 命令的参数、选项与帮助信息，再用 Textual 生成可编辑的操作界面。",
+    "features": [
+      "提取 CLI 参数结构",
+      "交互填写选项",
+      "执行命令"
+    ],
+    "use_cases": [
+      "为 Python Click 工具添加交互菜单",
+      "减少记忆复杂命令的负担"
+    ],
+    "requirements": "pip install trogon；需要可修改的 Click 应用",
+    "first_seen": "2026-12-02",
+    "report_text": "项目介绍\n读取 Click 命令的参数、选项与帮助信息，再用 Textual 生成可编辑的操作界面。\n\n核心功能\n提取 CLI 参数结构；交互填写选项；执行命令\n\n应用场景\n为 Python Click 工具添加交互菜单；减少记忆复杂命令的负担\n\n上手条件\npip install trogon；需要可修改的 Click 应用\n\n成熟度与推荐理由\nREADME 明确称仍处早期阶段；不是任意 EXE 的通用包装器，维护频率未确认。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/Textualize/trogon\n发布记录：https://github.com/Textualize/trogon/releases"
+  },
+  {
+    "name": "VizTracer",
+    "repo": "gaogaotiantian/viztracer",
+    "category": "Python",
+    "description": "可视化 Python 函数执行时间线",
+    "overview": "记录函数进入退出及并发执行情况，并通过 Perfetto 界面查看时间线。",
+    "features": [
+      "函数调用追踪",
+      "线程与异步分析",
+      "多进程追踪",
+      "浏览器查看报告"
+    ],
+    "use_cases": [
+      "定位批处理卡顿",
+      "分析 Web 服务耗时"
+    ],
+    "requirements": "pip install viztracer；viztracer script.py 后运行 vizviewer result.json",
+    "first_seen": "2026-12-02",
+    "report_text": "项目介绍\n记录函数进入退出及并发执行情况，并通过 Perfetto 界面查看时间线。\n\n核心功能\n函数调用追踪；线程与异步分析；多进程追踪；浏览器查看报告\n\n应用场景\n定位批处理卡顿；分析 Web 服务耗时\n\n上手条件\npip install viztracer；viztracer script.py 后运行 vizviewer result.json\n\n成熟度与推荐理由\n文档与 CI 齐备；追踪本身会产生开销，报告可能较大。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/gaogaotiantian/viztracer\n发布记录：https://github.com/gaogaotiantian/viztracer/releases"
+  },
+  {
+    "name": "Microsoft Edit",
+    "repo": "microsoft/edit",
+    "category": "Windows",
+    "description": "轻量级跨平台终端文本编辑器",
+    "overview": "Rust 实现的终端编辑器，采用类似现代编辑器的操作方式，适合临时修改文本。",
+    "features": [
+      "终端文本编辑",
+      "查找替换",
+      "Windows 与 Linux 支持"
+    ],
+    "use_cases": [
+      "修改配置文件",
+      "远程终端快速编辑脚本"
+    ],
+    "requirements": "Windows：winget install Microsoft.Edit",
+    "first_seen": "2026-12-02",
+    "report_text": "项目介绍\nRust 实现的终端编辑器，采用类似现代编辑器的操作方式，适合临时修改文本。\n\n核心功能\n终端文本编辑；查找替换；Windows 与 Linux 支持\n\n应用场景\n修改配置文件；远程终端快速编辑脚本\n\n上手条件\nWindows：winget install Microsoft.Edit\n\n成熟度与推荐理由\n已有正式发布，Release 记录包含 Windows 11 25H2 随附版本；不是完整 IDE。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/microsoft/edit\n发布记录：https://github.com/microsoft/edit/releases"
+  },
+  {
+    "name": "fastmcp-gateway",
+    "repo": "Ultrathink-Solutions/fastmcp-gateway",
+    "category": "AI",
+    "description": "按需发现并调用多个 MCP 服务的工具",
+    "overview": "Python 网关聚合上游 MCP 服务，通过少量元工具按需查询工具描述、参数和执行结果，避免一次加载所有工具定义。",
+    "features": [
+      "工具发现",
+      "参数 schema 查询",
+      "统一调用",
+      "注册表刷新"
+    ],
+    "use_cases": [
+      "统一多个 MCP 服务",
+      "实验按需加载工具的 Agent 架构"
+    ],
+    "requirements": "Python 3.11+；pip install fastmcp-gateway；需要上游 MCP 服务",
+    "first_seen": "2026-12-02",
+    "report_text": "项目介绍\nPython 网关聚合上游 MCP 服务，通过少量元工具按需查询工具描述、参数和执行结果，避免一次加载所有工具定义。\n\n核心功能\n工具发现；参数 schema 查询；统一调用；注册表刷新\n\n应用场景\n统一多个 MCP 服务；实验按需加载工具的 Agent 架构\n\n上手条件\nPython 3.11+；pip install fastmcp-gateway；需要上游 MCP 服务\n\n成熟度与推荐理由\n较小型候选项目，README 有安装及架构说明；生产稳定性、社区规模尚未核实，先在隔离环境试验。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/Ultrathink-Solutions/fastmcp-gateway\n发布记录：https://github.com/Ultrathink-Solutions/fastmcp-gateway/releases"
   }
 ]
