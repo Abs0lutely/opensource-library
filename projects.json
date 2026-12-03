@@ -774,5 +774,110 @@
     "requirements": "Python 3.11+；pip install fastmcp-gateway；需要上游 MCP 服务",
     "first_seen": "2026-12-02",
     "report_text": "项目介绍\nPython 网关聚合上游 MCP 服务，通过少量元工具按需查询工具描述、参数和执行结果，避免一次加载所有工具定义。\n\n核心功能\n工具发现；参数 schema 查询；统一调用；注册表刷新\n\n应用场景\n统一多个 MCP 服务；实验按需加载工具的 Agent 架构\n\n上手条件\nPython 3.11+；pip install fastmcp-gateway；需要上游 MCP 服务\n\n成熟度与推荐理由\n较小型候选项目，README 有安装及架构说明；生产稳定性、社区规模尚未核实，先在隔离环境试验。\n推荐用于上述场景的低成本验证，先以小规模样本测试。\n\n项目文档：https://github.com/Ultrathink-Solutions/fastmcp-gateway\n发布记录：https://github.com/Ultrathink-Solutions/fastmcp-gateway/releases"
+  },
+  {
+    "name": "Jujutsu",
+    "repo": "jj-vcs/jj",
+    "description": "兼容 Git 存储的版本控制系统",
+    "category": "开发",
+    "first_seen": "2026-12-03",
+    "overview": "Rust 编写的版本控制系统，将工作区变化自动记录为提交，提供操作日志与撤销机制，使用 Git 后端与现有仓库协作。",
+    "features": [
+      "工作区自动快照",
+      "操作日志与撤销",
+      "revset 提交查询",
+      "冲突作为独立对象管理"
+    ],
+    "use_cases": [
+      "在实验仓库中管理多个代码修改",
+      "撤销错误的版本控制操作",
+      "整理 Agent 生成的提交历史"
+    ],
+    "requirements": "需要 Git 基础；先在测试仓库练习，注意书签与 Git 分支的差异。",
+    "report_text": "项目介绍：Rust 编写的版本控制系统，将工作区变化自动记录为提交，提供操作日志与撤销机制，使用 Git 后端与现有仓库协作。\n\n核心功能：工作区自动快照；操作日志与撤销；revset 提交查询；冲突作为独立对象管理。\n\n实际应用：在实验仓库中管理多个代码修改；撤销错误的版本控制操作；整理 Agent 生成的提交历史。\n\n上手条件：需要 Git 基础；先在测试仓库练习，注意书签与 Git 分支的差异。\n\n成熟度与推荐理由：Apache-2.0；README 和教程齐备，仓库未归档；本次未核实最新发布日期。相比 Git 的暂存区模型，它提供另一种管理变更的方式，并非 Git 的图形界面。\n\n参考：https://github.com/jj-vcs/jj \nhttps://github.com/jj-vcs/jj/releases\nhttps://github.com/jj-vcs/jj/blob/HEAD/LICENSE"
+  },
+  {
+    "name": "Scalene",
+    "repo": "plasma-umass/scalene",
+    "description": "Python CPU、GPU 与内存性能分析",
+    "category": "Python",
+    "first_seen": "2026-12-03",
+    "overview": "通过性能采样定位 Python 程序的资源消耗，区分 Python 与原生代码的开销，并提供可视化报告及可选 AI 优化建议。",
+    "features": [
+      "CPU 分析",
+      "内存分析",
+      "GPU 分析",
+      "可视化性能报告"
+    ],
+    "use_cases": [
+      "排查批量文档转换的内存增长",
+      "定位数据处理程序的热点",
+      "对比优化前后的资源消耗"
+    ],
+    "requirements": "Python 环境；pip install scalene；GPU 和平台支持需按文档确认，AI 建议为可选功能。",
+    "report_text": "项目介绍：通过性能采样定位 Python 程序的资源消耗，区分 Python 与原生代码的开销，并提供可视化报告及可选 AI 优化建议。\n\n核心功能：CPU 分析；内存分析；GPU 分析；可视化性能报告。\n\n实际应用：排查批量文档转换的内存增长；定位数据处理程序的热点；对比优化前后的资源消耗。\n\n上手条件：Python 环境；pip install scalene；GPU 和平台支持需按文档确认，AI 建议为可选功能。\n\n成熟度与推荐理由：Apache-2.0；有文档和安装渠道，仓库未归档。与函数时间线追踪器不同，重点是资源消耗定位；分析结果不等同于无开销的生产测量。\n\n参考：https://github.com/plasma-umass/scalene \nhttps://github.com/plasma-umass/scalene/releases\nhttps://github.com/plasma-umass/scalene/blob/HEAD/LICENSE"
+  },
+  {
+    "name": "Cyclopts",
+    "repo": "BrianPugh/cyclopts",
+    "description": "基于类型注解构建 Python CLI",
+    "category": "Python",
+    "first_seen": "2026-12-03",
+    "overview": "将 Python 函数签名、类型注解与文档字符串转换为命令行参数解析和帮助页面，减少手写参数解析代码。",
+    "features": [
+      "类型驱动参数解析",
+      "自动帮助文档",
+      "支持 dataclass 与 Pydantic",
+      "自定义转换器与验证器"
+    ],
+    "use_cases": [
+      "将文件处理函数封装为 CLI",
+      "为自动化脚本建立统一参数接口",
+      "开发可维护的多子命令工具"
+    ],
+    "requirements": "Python 3.11 或以上；pip install cyclopts。",
+    "report_text": "项目介绍：将 Python 函数签名、类型注解与文档字符串转换为命令行参数解析和帮助页面，减少手写参数解析代码。\n\n核心功能：类型驱动参数解析；自动帮助文档；支持 dataclass 与 Pydantic；自定义转换器与验证器。\n\n实际应用：将文件处理函数封装为 CLI；为自动化脚本建立统一参数接口；开发可维护的多子命令工具。\n\n上手条件：Python 3.11 或以上；pip install cyclopts。\n\n成熟度与推荐理由：Apache-2.0；PyPI 可见 2026-10-27 发布的 5.3.2，未确认是否为当前最新版。适合复杂类型参数；不自动提供图形界面，也不保证兼容 Click 插件。\n\n参考：https://github.com/BrianPugh/cyclopts \nhttps://github.com/BrianPugh/cyclopts/releases\nhttps://github.com/BrianPugh/cyclopts/blob/HEAD/LICENSE"
+  },
+  {
+    "name": "GitHub MCP Server",
+    "repo": "github/github-mcp-server",
+    "description": "官方 GitHub Agent 工具服务",
+    "category": "AI",
+    "first_seen": "2026-12-03",
+    "overview": "以 MCP 协议将 GitHub 仓库、Issue、PR 和 Actions 等操作暴露给兼容的 AI 客户端，提供远程与本地部署选择。",
+    "features": [
+      "仓库及代码读取",
+      "Issue 与 PR 管理",
+      "Actions 工作流查询",
+      "工具集配置"
+    ],
+    "use_cases": [
+      "让 Agent 分析 CI 失败",
+      "自动整理 Issue",
+      "辅助审查 PR 与仓库变更"
+    ],
+    "requirements": "兼容 MCP 的客户端和 GitHub 授权；优先最小权限及只读模式，写入前核对操作。",
+    "report_text": "项目介绍：以 MCP 协议将 GitHub 仓库、Issue、PR 和 Actions 等操作暴露给兼容的 AI 客户端，提供远程与本地部署选择。\n\n核心功能：仓库及代码读取；Issue 与 PR 管理；Actions 工作流查询；工具集配置。\n\n实际应用：让 Agent 分析 CI 失败；自动整理 Issue；辅助审查 PR 与仓库变更。\n\n上手条件：兼容 MCP 的客户端和 GitHub 授权；优先最小权限及只读模式，写入前核对操作。\n\n成熟度与推荐理由：MIT；官方维护，2026-07-23 官方公告介绍对新版 MCP 规范的支持。Go 实现；不是通用 MCP 聚合器。\n\n参考：https://github.com/github/github-mcp-server \nhttps://github.com/github/github-mcp-server/releases\nhttps://github.com/github/github-mcp-server/blob/HEAD/LICENSE"
+  },
+  {
+    "name": "PowerToys",
+    "repo": "microsoft/PowerToys",
+    "description": "Windows 桌面效率工具集合",
+    "category": "Windows",
+    "first_seen": "2026-12-03",
+    "overview": "微软维护的 Windows 工具集合，将窗口布局、文件操作、快捷键和系统辅助功能整合在一个应用内。",
+    "features": [
+      "FancyZones 窗口布局",
+      "PowerRename 批量重命名",
+      "File Locksmith 文件占用检查",
+      "Environment Variables 环境变量管理"
+    ],
+    "use_cases": [
+      "组织多个开发窗口",
+      "批量整理文件名称",
+      "排查无法删除的被占用文件"
+    ],
+    "requirements": "Windows 10 2004 或更新版本、Windows 11；可用 winget install --id Microsoft.PowerToys --source winget。",
+    "report_text": "项目介绍：微软维护的 Windows 工具集合，将窗口布局、文件操作、快捷键和系统辅助功能整合在一个应用内。\n\n核心功能：FancyZones 窗口布局；PowerRename 批量重命名；File Locksmith 文件占用检查；Environment Variables 环境变量管理。\n\n实际应用：组织多个开发窗口；批量整理文件名称；排查无法删除的被占用文件。\n\n上手条件：Windows 10 2004 或更新版本、Windows 11；可用 winget install --id Microsoft.PowerToys --source winget。\n\n成熟度与推荐理由：MIT；官方文档与发布记录齐备，2026 年 9 月可见 0.101 系列预览更新；不将预览版视为当前稳定版。适合减少日常系统操作成本。\n\n参考：https://github.com/microsoft/PowerToys \nhttps://github.com/microsoft/PowerToys/releases\nhttps://github.com/microsoft/PowerToys/blob/HEAD/LICENSE"
   }
 ]
