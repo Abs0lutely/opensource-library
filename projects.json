@@ -879,5 +879,100 @@
     ],
     "requirements": "Windows 10 2004 或更新版本、Windows 11；可用 winget install --id Microsoft.PowerToys --source winget。",
     "report_text": "项目介绍：微软维护的 Windows 工具集合，将窗口布局、文件操作、快捷键和系统辅助功能整合在一个应用内。\n\n核心功能：FancyZones 窗口布局；PowerRename 批量重命名；File Locksmith 文件占用检查；Environment Variables 环境变量管理。\n\n实际应用：组织多个开发窗口；批量整理文件名称；排查无法删除的被占用文件。\n\n上手条件：Windows 10 2004 或更新版本、Windows 11；可用 winget install --id Microsoft.PowerToys --source winget。\n\n成熟度与推荐理由：MIT；官方文档与发布记录齐备，2026 年 9 月可见 0.101 系列预览更新；不将预览版视为当前稳定版。适合减少日常系统操作成本。\n\n参考：https://github.com/microsoft/PowerToys \nhttps://github.com/microsoft/PowerToys/releases\nhttps://github.com/microsoft/PowerToys/blob/HEAD/LICENSE"
+  },
+  {
+    "name": "Hyperfine",
+    "repo": "sharkdp/hyperfine",
+    "description": "重复运行命令，测量并比较耗时",
+    "category": "开发",
+    "overview": "命令行基准测试工具。可重复执行一条或多条命令，统计耗时并导出结果，适合比较优化前后的整个程序。",
+    "features": [
+      "预热和多轮运行",
+      "参数扫描",
+      "导出 JSON 结果"
+    ],
+    "use_cases": [
+      "比较两种 PDF 解析流程的耗时",
+      "测量不同并发参数或脚本版本"
+    ],
+    "requirements": "可通过命令行运行的程序。比较时使用相同输入和运行条件。",
+    "report_text": "单次计时会受缓存、后台任务和程序初始化影响。可以运行 hyperfine --warmup 3 --runs 10 \"python old.py\" \"python new.py\"，统一预热并分别运行十次。使用 --export-json 可保存结果。Hyperfine 测量整个命令的耗时。需要定位到具体函数或资源瓶颈时，可接着用 VizTracer 或 Scalene。平台支持的性能指标可能不同。",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "name": "uv",
+    "repo": "astral-sh/uv",
+    "description": "管理 Python 版本、依赖、工具和项目环境",
+    "category": "Python",
+    "overview": "用一套命令管理 Python 项目、虚拟环境、锁文件和独立安装的 CLI 工具。",
+    "features": [
+      "依赖解析和锁文件",
+      "Python 版本管理",
+      "隔离运行 CLI 工具"
+    ],
+    "use_cases": [
+      "按锁文件复现 Python 项目环境",
+      "隔离安装 Ruff 等命令行工具"
+    ],
+    "requirements": "支持的平台及安装方式见官方文档。有系统级依赖的项目仍需按项目说明准备。",
+    "report_text": "在项目中用 uv add 添加依赖，用 uv sync 从项目配置和锁文件同步环境，再用 uv run 运行命令。uv tool install 适合长期安装独立工具，uvx 适合临时运行。已有涉及非 Python 原生依赖的 Conda 项目，可以继续使用原来的环境。",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "name": "qsv",
+    "repo": "dathere/qsv",
+    "description": "在命令行清洗、统计和转换表格数据",
+    "category": "开发",
+    "overview": "提供可组合的表格处理命令，适合将重复的 CSV 操作保存为一套可复现的流程。",
+    "features": [
+      "统计和字段频数",
+      "分组、去重和连接",
+      "格式验证和转换"
+    ],
+    "use_cases": [
+      "清理实验仪器导出的 CSV",
+      "检查日志记录中的重复项与字段分布"
+    ],
+    "requirements": "按操作系统选择构建版本。部分扩展功能取决于构建和配置。",
+    "report_text": "从 qsv count、qsv stats 和 qsv frequency 入手，先了解行数、列分布和常见取值。可以再用 dedup 处理重复记录，或用 schema 和 validate 检查输入格式。用于实验数据时，保留原始文件、数据清洗命令和输出，以便复核。",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "name": "Pydantic Logfire SDK",
+    "repo": "pydantic/logfire",
+    "description": "为 Python 应用记录日志、指标和调用追踪",
+    "category": "Python",
+    "overview": "开放源代码的 Python SDK，以 OpenTelemetry 信号记录一次请求或后台任务的执行过程。",
+    "features": [
+      "调用追踪、日志和指标",
+      "常见 Python 库的插桩",
+      "支持导出至兼容的 OpenTelemetry 后端"
+    ],
+    "use_cases": [
+      "查找 Flask 或 FastAPI 的慢请求",
+      "查看 Agent 工具调用各步骤的耗时"
+    ],
+    "requirements": "部署前配置遥测目的地，并确认为允许收集的字段。官方托管服务端与界面为闭源。",
+    "report_text": "当日志只能显示请求最终失败时，调用追踪可显示请求里的多个步骤和各自耗时。Python 代码可以用 logfire.span 为某个步骤建立调用区间，并在同一区间内记录日志。GitHub 仓库开放的是 SDK 与文档，官方服务端应用为闭源。也可以使用兼容 OpenTelemetry 的后端。",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "name": "Windows Terminal",
+    "repo": "microsoft/terminal",
+    "description": "在同一终端内管理 PowerShell、CMD 和 WSL",
+    "category": "Windows",
+    "overview": "微软的 Windows 终端应用。标签页、分屏和配置文件适合需要同时管理多个命令行任务的工作流。",
+    "features": [
+      "标签页与分屏",
+      "可配置启动目录",
+      "快捷键与配置文件"
+    ],
+    "use_cases": [
+      "左侧运行应用，右侧执行 Git 命令",
+      "为常用项目配置固定的启动目录"
+    ],
+    "requirements": "上游 README 目前列出 Windows 10 2004（19041）或更新版本。",
+    "report_text": "可为 PowerShell、CMD 或 WSL 建立不同的配置，再为常用项目设置启动目录和快捷键。分屏适合同时运行应用、查看日志和操作 Git。上游仓库还涵盖 Windows Console Host 与相关命令行组件。",
+    "first_seen": "2026-12-04"
   }
 ]
