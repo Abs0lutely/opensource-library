@@ -974,5 +974,110 @@
     "requirements": "上游 README 目前列出 Windows 10 2004（19041）或更新版本。",
     "report_text": "可为 PowerShell、CMD 或 WSL 建立不同的配置，再为常用项目设置启动目录和快捷键。分屏适合同时运行应用、查看日志和操作 Git。上游仓库还涵盖 Windows Console Host 与相关命令行组件。",
     "first_seen": "2026-12-04"
+  },
+  {
+    "name": "delta",
+    "repo": "dandavison/delta",
+    "category": "开发",
+    "description": "增强 Git 差异阅读体验",
+    "first_seen": "2026-12-07",
+    "overview": "将 Git 的 diff、show 和 log 输出交给专门的渲染器，改善代码审查体验。README 还介绍了实验性 TUI，可交互浏览和暂存变更。",
+    "features": [
+      "语法高亮与并排差异",
+      "差异区块导航",
+      "Git pager 集成",
+      "实验性 TUI"
+    ],
+    "use_cases": [
+      "审查编码 Agent 生成的补丁",
+      "检查配置文件修改",
+      "浏览提交历史"
+    ],
+    "requirements": "安装 delta 并配置 Git；先在单个仓库试用，TUI 配置可能发生破坏性变化。",
+    "report_text": "项目介绍：将 Git 的 diff、show 和 log 输出交给专门的渲染器，改善代码审查体验。README 还介绍了实验性 TUI，可交互浏览和暂存变更。\n技术栈：Rust\n核心功能：语法高亮与并排差异；差异区块导航；Git pager 集成；实验性 TUI\n应用场景：审查编码 Agent 生成的补丁；检查配置文件修改；浏览提交历史\n上手条件：安装 delta 并配置 Git；先在单个仓库试用，TUI 配置可能发生破坏性变化。\n成熟度：经典工具；仓库未归档，README 明确标注 TUI 为实验功能，未核实发布日期及许可证。 实时 Stars 和最新提交日期未确认。\n推荐理由：增强 Git 差异阅读体验，可减少重复开发或手工操作。\n参考：https://github.com/dandavison/delta#readme\nhttps://github.com/dandavison/delta/releases"
+  },
+  {
+    "name": "ripgrep",
+    "repo": "BurntSushi/ripgrep",
+    "category": "开发",
+    "description": "快速递归搜索文本和代码",
+    "first_seen": "2026-12-07",
+    "overview": "通过正则表达式递归搜索文件，默认遵循 gitignore 并跳过隐藏和二进制文件，适合大量文本的定位。",
+    "features": [
+      "正则搜索",
+      "文件类型筛选",
+      "行号输出",
+      "忽略规则"
+    ],
+    "use_cases": [
+      "定位大型仓库中的函数或配置",
+      "搜索 Markdown 教材中的关键词",
+      "查找日志中的异常"
+    ],
+    "requirements": "Windows、Linux 或 macOS 安装 rg；复杂正则需要学习，默认忽略规则可能漏掉目标。",
+    "report_text": "项目介绍：通过正则表达式递归搜索文件，默认遵循 gitignore 并跳过隐藏和二进制文件，适合大量文本的定位。\n技术栈：Rust\n核心功能：正则搜索；文件类型筛选；行号输出；忽略规则\n应用场景：定位大型仓库中的函数或配置；搜索 Markdown 教材中的关键词；查找日志中的异常\n上手条件：Windows、Linux 或 macOS 安装 rg；复杂正则需要学习，默认忽略规则可能漏掉目标。\n成熟度：成熟经典工具，仓库未归档；README 标注 MIT 或 Unlicense。 实时 Stars 和最新提交日期未确认。\n推荐理由：快速递归搜索文本和代码，可减少重复开发或手工操作。\n参考：https://github.com/BurntSushi/ripgrep#readme\nhttps://github.com/BurntSushi/ripgrep/releases"
+  },
+  {
+    "name": "sqlite-utils",
+    "repo": "simonw/sqlite-utils",
+    "category": "Python",
+    "description": "快速导入和操作 SQLite 数据",
+    "first_seen": "2026-12-07",
+    "overview": "提供 CLI 和 Python 库，可将 JSON、CSV 或 TSV 导入 SQLite 并推断表结构，还支持直接对文件进行内存 SQL 查询。",
+    "features": [
+      "自动建表与数据导入",
+      "内存 SQL 查询",
+      "全文搜索配置",
+      "表结构转换与迁移"
+    ],
+    "use_cases": [
+      "将项目清单转换为可查询数据库",
+      "清洗实验记录",
+      "为文档索引建立全文检索"
+    ],
+    "requirements": "pip install sqlite-utils；需要基本 SQL 知识，自动推断的字段类型应检查。",
+    "report_text": "项目介绍：提供 CLI 和 Python 库，可将 JSON、CSV 或 TSV 导入 SQLite 并推断表结构，还支持直接对文件进行内存 SQL 查询。\n技术栈：Python\n核心功能：自动建表与数据导入；内存 SQL 查询；全文搜索配置；表结构转换与迁移\n应用场景：将项目清单转换为可查询数据库；清洗实验记录；为文档索引建立全文检索\n上手条件：pip install sqlite-utils；需要基本 SQL 知识，自动推断的字段类型应检查。\n成熟度：专项成熟工具，仓库未归档，README 标注 Apache-2.0，并提供 4.0 升级指南。 实时 Stars 和最新提交日期未确认。\n推荐理由：快速导入和操作 SQLite 数据，可减少重复开发或手工操作。\n参考：https://github.com/simonw/sqlite-utils#readme\nhttps://github.com/simonw/sqlite-utils/releases"
+  },
+  {
+    "name": "Datasette",
+    "repo": "simonw/datasette",
+    "category": "Python",
+    "description": "将 SQLite 数据库变成可浏览的网站和 API",
+    "first_seen": "2026-12-07",
+    "overview": "读取 SQLite 数据库并提供交互式网页和数据 API，适合快速探索或发布结构化数据，而无需从零开发后端。",
+    "features": [
+      "网页浏览数据库",
+      "数据查询 API",
+      "元数据配置",
+      "插件生态"
+    ],
+    "use_cases": [
+      "快速搭建开源项目数据浏览器",
+      "展示实验数据",
+      "检查本地数据库"
+    ],
+    "requirements": "README 要求 Python 3.11+；pip install datasette；公开部署前检查数据与权限。",
+    "report_text": "项目介绍：读取 SQLite 数据库并提供交互式网页和数据 API，适合快速探索或发布结构化数据，而无需从零开发后端。\n技术栈：Python\n核心功能：网页浏览数据库；数据查询 API；元数据配置；插件生态\n应用场景：快速搭建开源项目数据浏览器；展示实验数据；检查本地数据库\n上手条件：README 要求 Python 3.11+；pip install datasette；公开部署前检查数据与权限。\n成熟度：成熟专项工具，仓库未归档，README 标注 Apache-2.0，提供文档及演示。 实时 Stars 和最新提交日期未确认。\n推荐理由：将 SQLite 数据库变成可浏览的网站和 API，可减少重复开发或手工操作。\n参考：https://github.com/simonw/datasette#readme\nhttps://github.com/simonw/datasette/releases"
+  },
+  {
+    "name": "Flask-SQLAlchemy",
+    "repo": "pallets-eco/flask-sqlalchemy",
+    "category": "Python",
+    "description": "简化 Flask 应用的 ORM 数据库集成",
+    "first_seen": "2026-12-07",
+    "overview": "在 Flask 中集成 SQLAlchemy，提供与应用上下文结合的数据库会话、模型及常用辅助功能。",
+    "features": [
+      "ORM 模型定义",
+      "应用上下文集成",
+      "数据库会话管理",
+      "SQLAlchemy 查询接口"
+    ],
+    "use_cases": [
+      "开发 Flask 数据管理后台",
+      "实现用户和项目之间的关联",
+      "将 JSON 数据迁移到关系数据库"
+    ],
+    "requirements": "pip install flask-sqlalchemy；需要 Flask 和 SQLAlchemy 基础，生产数据库迁移需另行管理。",
+    "report_text": "项目介绍：在 Flask 中集成 SQLAlchemy，提供与应用上下文结合的数据库会话、模型及常用辅助功能。\n技术栈：Python\n核心功能：ORM 模型定义；应用上下文集成；数据库会话管理；SQLAlchemy 查询接口\n应用场景：开发 Flask 数据管理后台；实现用户和项目之间的关联；将 JSON 数据迁移到关系数据库\n上手条件：pip install flask-sqlalchemy；需要 Flask 和 SQLAlchemy 基础，生产数据库迁移需另行管理。\n成熟度：经典扩展，仓库未归档，属于 Pallets 社区生态；本次未核实许可证文件和最新发布。 实时 Stars 和最新提交日期未确认。\n推荐理由：简化 Flask 应用的 ORM 数据库集成，可减少重复开发或手工操作。\n参考：https://github.com/pallets-eco/flask-sqlalchemy#readme\nhttps://github.com/pallets-eco/flask-sqlalchemy/releases"
   }
 ]
