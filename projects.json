@@ -1079,5 +1079,111 @@
     ],
     "requirements": "pip install flask-sqlalchemy；需要 Flask 和 SQLAlchemy 基础，生产数据库迁移需另行管理。",
     "report_text": "项目介绍：在 Flask 中集成 SQLAlchemy，提供与应用上下文结合的数据库会话、模型及常用辅助功能。\n技术栈：Python\n核心功能：ORM 模型定义；应用上下文集成；数据库会话管理；SQLAlchemy 查询接口\n应用场景：开发 Flask 数据管理后台；实现用户和项目之间的关联；将 JSON 数据迁移到关系数据库\n上手条件：pip install flask-sqlalchemy；需要 Flask 和 SQLAlchemy 基础，生产数据库迁移需另行管理。\n成熟度：经典扩展，仓库未归档，属于 Pallets 社区生态；本次未核实许可证文件和最新发布。 实时 Stars 和最新提交日期未确认。\n推荐理由：简化 Flask 应用的 ORM 数据库集成，可减少重复开发或手工操作。\n参考：https://github.com/pallets-eco/flask-sqlalchemy#readme\nhttps://github.com/pallets-eco/flask-sqlalchemy/releases"
+  },
+  {
+    "name": "Posting",
+    "repo": "darrenburns/posting",
+    "category": "终端 API 调试",
+    "description": "终端内的 HTTP/API 调试客户端，第三代采用 Go 单文件程序。",
+    "overview": "通过交互式终端组织请求和响应，请求保存在本地 YAML 文件中，可纳入版本控制。第三代 README 明确标注 beta，支持 Agent 通过 remote 接口发请求。",
+    "features": [
+      "HTTP、GraphQL、gRPC 与 SSE",
+      "请求标签页及环境变量",
+      "JSON 树与 JSONPath 筛选",
+      "导入 OpenAPI、Postman、Bruno",
+      "Agent 远程发请求"
+    ],
+    "use_cases": [
+      "调试 Flask API",
+      "观察流式模型接口",
+      "维护可版本控制的接口测试集合"
+    ],
+    "requirements": "Windows、Linux、macOS 可下载对应发行包；源码安装需 Go 1.25.5+。第三代仍为 beta。",
+    "first_seen": "2026-12-08",
+    "report_text": "通过交互式终端组织请求和响应，请求保存在本地 YAML 文件中，可纳入版本控制。第三代 README 明确标注 beta，支持 Agent 通过 remote 接口发请求。\n\n核心功能：HTTP、GraphQL、gRPC 与 SSE；请求标签页及环境变量；JSON 树与 JSONPath 筛选；导入 OpenAPI、Postman、Bruno；Agent 远程发请求。\n\n应用场景：调试 Flask API；观察流式模型接口；维护可版本控制的接口测试集合。\n\n上手条件：Windows、Linux、macOS 可下载对应发行包；源码安装需 Go 1.25.5+。第三代仍为 beta。\n\n成熟度及推荐理由：Apache-2.0；适合需要键盘操作及本地请求管理的开发者。\n\n来源：https://github.com/darrenburns/posting#readme\n发布记录：https://github.com/darrenburns/posting/releases"
+  },
+  {
+    "name": "files-to-prompt",
+    "repo": "simonw/files-to-prompt",
+    "category": "AI 编程",
+    "description": "将目录中的文本文件整理为模型可读的单份上下文。",
+    "overview": "递归读取指定文件和目录，保留相对路径与文件边界，支持 Markdown 或 XML 输出，适合不具备文件访问能力的模型。",
+    "features": [
+      "按扩展名筛选",
+      "遵循 gitignore 并支持额外排除",
+      "Markdown 与 XML 输出",
+      "可添加行号及保存输出"
+    ],
+    "use_cases": [
+      "整理代码供模型审查",
+      "汇总 Markdown 教材章节",
+      "生成可复现的代码上下文"
+    ],
+    "requirements": "Python 环境，pip install files-to-prompt；发送前检查敏感内容及上下文长度。",
+    "first_seen": "2026-12-08",
+    "report_text": "递归读取指定文件和目录，保留相对路径与文件边界，支持 Markdown 或 XML 输出，适合不具备文件访问能力的模型。\n\n核心功能：按扩展名筛选；遵循 gitignore 并支持额外排除；Markdown 与 XML 输出；可添加行号及保存输出。\n\n应用场景：整理代码供模型审查；汇总 Markdown 教材章节；生成可复现的代码上下文。\n\n上手条件：Python 环境，pip install files-to-prompt；发送前检查敏感内容及上下文长度。\n\n成熟度及推荐理由：Apache-2.0；专项工具，README 有测试及发布入口，最新维护日期未核实。\n\n来源：https://github.com/simonw/files-to-prompt#readme\n发布记录：https://github.com/simonw/files-to-prompt/releases"
+  },
+  {
+    "name": "Pyright",
+    "repo": "microsoft/pyright",
+    "category": "Python 开发",
+    "description": "在运行前检查 Python 类型错误。",
+    "overview": "基于类型注解分析代码，不必执行程序即可发现不匹配的参数、返回值及潜在空值访问。提供 CLI 与编辑器扩展。",
+    "features": [
+      "静态类型分析",
+      "命令行检查",
+      "编辑器集成",
+      "项目级配置"
+    ],
+    "use_cases": [
+      "检查 AI 生成的 Python 代码",
+      "检查后端接口类型",
+      "在 CI 中阻止类型回归"
+    ],
+    "requirements": "CLI 可通过 npm 安装，需 Node.js；项目需合理类型注解。",
+    "first_seen": "2026-12-08",
+    "report_text": "基于类型注解分析代码，不必执行程序即可发现不匹配的参数、返回值及潜在空值访问。提供 CLI 与编辑器扩展。\n\n核心功能：静态类型分析；命令行检查；编辑器集成；项目级配置。\n\n应用场景：检查 AI 生成的 Python 代码；检查后端接口类型；在 CI 中阻止类型回归。\n\n上手条件：CLI 可通过 npm 安装，需 Node.js；项目需合理类型注解。\n\n成熟度及推荐理由：成熟项目，官方提供文档与性能基准；本次许可证文件未核实。\n\n来源：https://github.com/microsoft/pyright#readme\n发布记录：https://github.com/microsoft/pyright/releases"
+  },
+  {
+    "name": "jq",
+    "repo": "jqlang/jq",
+    "category": "数据处理",
+    "description": "使用命令行筛选、转换 JSON 数据。",
+    "overview": "用表达式对 JSON 对象及数组进行映射、筛选、分组与重组，C 实现，提供独立可执行文件。",
+    "features": [
+      "字段提取",
+      "数组筛选与映射",
+      "结构重组",
+      "格式化 JSON"
+    ],
+    "use_cases": [
+      "分析 API 响应",
+      "检查 JSON 数据库重复记录",
+      "处理自动化任务输出"
+    ],
+    "requirements": "下载对应平台二进制；需学习基本过滤表达式，Windows shell 引号规则需注意。",
+    "first_seen": "2026-12-08",
+    "report_text": "用表达式对 JSON 对象及数组进行映射、筛选、分组与重组，C 实现，提供独立可执行文件。\n\n核心功能：字段提取；数组筛选与映射；结构重组；格式化 JSON。\n\n应用场景：分析 API 响应；检查 JSON 数据库重复记录；处理自动化任务输出。\n\n上手条件：下载对应平台二进制；需学习基本过滤表达式，Windows shell 引号规则需注意。\n\n成熟度及推荐理由：MIT（文档另有许可）；经典工具，具备官方文档及发布渠道。\n\n来源：https://github.com/jqlang/jq#readme\n发布记录：https://github.com/jqlang/jq/releases"
+  },
+  {
+    "name": "VHS",
+    "repo": "charmbracelet/vhs",
+    "category": "开发者效率",
+    "description": "以脚本生成可复现的终端演示 GIF。",
+    "overview": "通过 .tape 文件描述输入命令、按键、等待与终端尺寸，在虚拟终端中执行并录制，适合自动生成项目演示。",
+    "features": [
+      "脚本化终端录制",
+      "控制尺寸、字体及等待时间",
+      "录制操作生成 tape",
+      "支持 Docker 运行"
+    ],
+    "use_cases": [
+      "生成 CLI 项目 README 演示",
+      "制作命令行教学素材",
+      "在 CI 中重新生成演示"
+    ],
+    "requirements": "需 FFmpeg；Windows 可使用 Scoop 或发行包。录制命令会真实执行，应避免敏感信息。",
+    "first_seen": "2026-12-08",
+    "report_text": "通过 .tape 文件描述输入命令、按键、等待与终端尺寸，在虚拟终端中执行并录制，适合自动生成项目演示。\n\n核心功能：脚本化终端录制；控制尺寸、字体及等待时间；录制操作生成 tape；支持 Docker 运行。\n\n应用场景：生成 CLI 项目 README 演示；制作命令行教学素材；在 CI 中重新生成演示。\n\n上手条件：需 FFmpeg；Windows 可使用 Scoop 或发行包。录制命令会真实执行，应避免敏感信息。\n\n成熟度及推荐理由：MIT；文档及示例齐全，最近发布日未核实。\n\n来源：https://github.com/charmbracelet/vhs#readme\n发布记录：https://github.com/charmbracelet/vhs/releases"
   }
 ]
