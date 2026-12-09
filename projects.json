@@ -1185,5 +1185,131 @@
     "requirements": "需 FFmpeg；Windows 可使用 Scoop 或发行包。录制命令会真实执行，应避免敏感信息。",
     "first_seen": "2026-12-08",
     "report_text": "通过 .tape 文件描述输入命令、按键、等待与终端尺寸，在虚拟终端中执行并录制，适合自动生成项目演示。\n\n核心功能：脚本化终端录制；控制尺寸、字体及等待时间；录制操作生成 tape；支持 Docker 运行。\n\n应用场景：生成 CLI 项目 README 演示；制作命令行教学素材；在 CI 中重新生成演示。\n\n上手条件：需 FFmpeg；Windows 可使用 Scoop 或发行包。录制命令会真实执行，应避免敏感信息。\n\n成熟度及推荐理由：MIT；文档及示例齐全，最近发布日未核实。\n\n来源：https://github.com/charmbracelet/vhs#readme\n发布记录：https://github.com/charmbracelet/vhs/releases"
+  },
+  {
+    "name": "Playwright CLI",
+    "repo": "microsoft/playwright-cli",
+    "category": "Agent 工具",
+    "description": "面向编码 Agent 的浏览器自动化命令行工具。",
+    "first_seen": "2026-12-09",
+    "overview": "通过简短 CLI 命令控制浏览器会话，配合可安装的 Skill 让编码 Agent 操作页面、验证交互并保存截图，减少一次性加载大量工具定义的需要。",
+    "features": [
+      "打开网页并执行点击、输入等操作",
+      "支持无头及可见浏览器",
+      "独立命名会话与可选持久化",
+      "安装 Agent Skill"
+    ],
+    "use_cases": [
+      "自动验证网页交互",
+      "让编码 Agent 检查前端修改",
+      "复现浏览器操作问题"
+    ],
+    "requirements": "Node.js 20+；可手动使用或配合编码 Agent。",
+    "report_text": "通过简短 CLI 命令控制浏览器会话，配合可安装的 Skill 让编码 Agent 操作页面、验证交互并保存截图，减少一次性加载大量工具定义的需要。\n\n核心功能：打开网页并执行点击、输入等操作；支持无头及可见浏览器；独立命名会话与可选持久化；安装 Agent Skill。\n\n应用场景：自动验证网页交互；让编码 Agent 检查前端修改；复现浏览器操作问题。\n\n运行条件：Node.js 20+；可手动使用或配合编码 Agent。\n\n技术栈、维护状态与推荐理由：TypeScript/Node.js；Apache-2.0；2026-12-07 提交更新定时依赖同步工作流。适合探索 CLI 与 Skill 组合，不代表所有场景都比 MCP 更省上下文。\n\n参考：https://github.com/microsoft/playwright-cli\nhttps://github.com/microsoft/playwright-cli/releases\nhttps://github.com/microsoft/playwright-cli/commits/"
+  },
+  {
+    "name": "shot-scraper",
+    "repo": "simonw/shot-scraper",
+    "category": "自动化",
+    "description": "通过命令行自动生成网页截图、视频和提取网页数据。",
+    "first_seen": "2026-12-09",
+    "overview": "基于 Playwright 驱动浏览器，将网页截图和 JavaScript 数据提取封装成 CLI，可在持续集成中重复生成文档素材。",
+    "features": [
+      "网页截图",
+      "录制视频演示",
+      "执行 JavaScript 提取数据",
+      "支持 GitHub Actions 自动化"
+    ],
+    "use_cases": [
+      "自动更新软件文档截图",
+      "检查网站改版效果",
+      "定期保存公开网页快照"
+    ],
+    "requirements": "Python、pip 及通过 shot-scraper install 安装的浏览器。",
+    "report_text": "基于 Playwright 驱动浏览器，将网页截图和 JavaScript 数据提取封装成 CLI，可在持续集成中重复生成文档素材。\n\n核心功能：网页截图；录制视频演示；执行 JavaScript 提取数据；支持 GitHub Actions 自动化。\n\n应用场景：自动更新软件文档截图；检查网站改版效果；定期保存公开网页快照。\n\n运行条件：Python、pip 及通过 shot-scraper install 安装的浏览器。\n\n技术栈、维护状态与推荐理由：Python；Apache-2.0；2026-12-07 提交调整测试运行环境，说明浏览器与运行环境兼容性仍需注意。专项工具，非新开源。\n\n参考：https://github.com/simonw/shot-scraper\nhttps://github.com/simonw/shot-scraper/releases\nhttps://github.com/simonw/shot-scraper/commits/"
+  },
+  {
+    "name": "Playwright",
+    "repo": "microsoft/playwright",
+    "category": "开发者工具",
+    "description": "跨浏览器 Web 自动化与端到端测试框架。",
+    "first_seen": "2026-12-09",
+    "overview": "通过统一 API 操作 Chromium、Firefox 和 WebKit，提供自动等待、隔离浏览器上下文及失败追踪，使页面交互测试可重复执行。",
+    "features": [
+      "跨浏览器测试",
+      "自动等待与定位器",
+      "隔离测试上下文",
+      "Trace Viewer 追踪与并行测试"
+    ],
+    "use_cases": [
+      "验证网页按钮和表单",
+      "检查前端回归",
+      "自动化浏览器操作"
+    ],
+    "requirements": "Node.js 及浏览器依赖；Python 用户可选择官方 Python 绑定。",
+    "report_text": "通过统一 API 操作 Chromium、Firefox 和 WebKit，提供自动等待、隔离浏览器上下文及失败追踪，使页面交互测试可重复执行。\n\n核心功能：跨浏览器测试；自动等待与定位器；隔离测试上下文；Trace Viewer 追踪与并行测试。\n\n应用场景：验证网页按钮和表单；检查前端回归；自动化浏览器操作。\n\n运行条件：Node.js 及浏览器依赖；Python 用户可选择官方 Python 绑定。\n\n技术栈、维护状态与推荐理由：TypeScript；Apache-2.0；2026-12-09 主线提交增加 MCP 的 service worker 日志及请求支持，未确认正式发布。成熟框架。\n\n参考：https://github.com/microsoft/playwright\nhttps://github.com/microsoft/playwright/releases\nhttps://github.com/microsoft/playwright/commits/"
+  },
+  {
+    "name": "py-spy",
+    "repo": "benfred/py-spy",
+    "category": "开发者工具",
+    "description": "无需修改目标代码即可采样分析运行中的 Python 进程。",
+    "first_seen": "2026-12-09",
+    "overview": "使用操作系统进程内存读取能力获取 CPython 调用栈，在目标进程之外采样，帮助定位耗时函数和卡住的位置。",
+    "features": [
+      "按 PID 附加运行进程",
+      "生成火焰图",
+      "实时显示热点函数",
+      "转储线程调用栈"
+    ],
+    "use_cases": [
+      "排查长时间运行的批处理",
+      "定位后端服务卡顿",
+      "检查 Python 程序 CPU 热点"
+    ],
+    "requirements": "支持 Windows、Linux、macOS 等；需要相应进程访问权限和兼容 CPython 版本。",
+    "report_text": "使用操作系统进程内存读取能力获取 CPython 调用栈，在目标进程之外采样，帮助定位耗时函数和卡住的位置。\n\n核心功能：按 PID 附加运行进程；生成火焰图；实时显示热点函数；转储线程调用栈。\n\n应用场景：排查长时间运行的批处理；定位后端服务卡顿；检查 Python 程序 CPU 热点。\n\n运行条件：支持 Windows、Linux、macOS 等；需要相应进程访问权限和兼容 CPython 版本。\n\n技术栈、维护状态与推荐理由：Rust；MIT；2026-11-19 提交调整 PyPI wheel 发布目录。成熟专项工具；采样并非零开销，也不能直接测量 GPU 利用率。\n\n参考：https://github.com/benfred/py-spy\nhttps://github.com/benfred/py-spy/releases\nhttps://github.com/benfred/py-spy/commits/"
+  },
+  {
+    "name": "fd",
+    "repo": "sharkdp/fd",
+    "category": "开发者工具",
+    "description": "快速递归查找文件与目录的命令行工具。",
+    "first_seen": "2026-12-09",
+    "overview": "通过并行遍历目录及友好的过滤规则查找文件名，默认忽略隐藏文件和 gitignore 匹配项，与搜索文件内容的工具互补。",
+    "features": [
+      "正则与 glob 搜索",
+      "按扩展名过滤",
+      "并行目录遍历",
+      "对匹配项执行命令"
+    ],
+    "use_cases": [
+      "定位批量转换后的文档",
+      "查找项目配置文件",
+      "为批处理筛选输入文件"
+    ],
+    "requirements": "跨平台独立 CLI；Windows 可通过发行包或包管理器安装。",
+    "report_text": "通过并行遍历目录及友好的过滤规则查找文件名，默认忽略隐藏文件和 gitignore 匹配项，与搜索文件内容的工具互补。\n\n核心功能：正则与 glob 搜索；按扩展名过滤；并行目录遍历；对匹配项执行命令。\n\n应用场景：定位批量转换后的文档；查找项目配置文件；为批处理筛选输入文件。\n\n运行条件：跨平台独立 CLI；Windows 可通过发行包或包管理器安装。\n\n技术栈、维护状态与推荐理由：Rust；已核实 MIT 许可证文件；2026-12-09 提交更新 Windows 安装文档。成熟工具。\n\n参考：https://github.com/sharkdp/fd\nhttps://github.com/sharkdp/fd/releases\nhttps://github.com/sharkdp/fd/commits/"
+  },
+  {
+    "name": "pypdf",
+    "repo": "py-pdf/pypdf",
+    "category": "文档处理",
+    "description": "纯 Python PDF 拆分、合并与页面操作库。",
+    "first_seen": "2026-12-09",
+    "overview": "直接读取和写入 PDF 文档结构，支持页面重组、元数据、文本提取及加密操作，不需要把每页渲染成图片。",
+    "features": [
+      "拆分与合并 PDF",
+      "裁剪及变换页面",
+      "提取文本与元数据",
+      "加密解密与注释操作"
+    ],
+    "use_cases": [
+      "按已知页码拆分教材",
+      "批量合并文档",
+      "为 PDF 解析流程准备输入文件"
+    ],
+    "requirements": "Python 和 pip；AES 操作需要 crypto 扩展依赖；扫描件文字识别需另配 OCR。",
+    "report_text": "直接读取和写入 PDF 文档结构，支持页面重组、元数据、文本提取及加密操作，不需要把每页渲染成图片。\n\n核心功能：拆分与合并 PDF；裁剪及变换页面；提取文本与元数据；加密解密与注释操作。\n\n应用场景：按已知页码拆分教材；批量合并文档；为 PDF 解析流程准备输入文件。\n\n运行条件：Python 和 pip；AES 操作需要 crypto 扩展依赖；扫描件文字识别需另配 OCR。\n\n技术栈、维护状态与推荐理由：Python；BSD 风格许可证；2026-12-09 提交修复缺少 BitsPerComponent 的图像蒙版解码问题，未确认正式发布。成熟库。\n\n参考：https://github.com/py-pdf/pypdf\nhttps://github.com/py-pdf/pypdf/releases\nhttps://github.com/py-pdf/pypdf/commits/"
   }
 ]
