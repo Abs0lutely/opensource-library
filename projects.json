@@ -1311,5 +1311,153 @@
     ],
     "requirements": "Python 和 pip；AES 操作需要 crypto 扩展依赖；扫描件文字识别需另配 OCR。",
     "report_text": "直接读取和写入 PDF 文档结构，支持页面重组、元数据、文本提取及加密操作，不需要把每页渲染成图片。\n\n核心功能：拆分与合并 PDF；裁剪及变换页面；提取文本与元数据；加密解密与注释操作。\n\n应用场景：按已知页码拆分教材；批量合并文档；为 PDF 解析流程准备输入文件。\n\n运行条件：Python 和 pip；AES 操作需要 crypto 扩展依赖；扫描件文字识别需另配 OCR。\n\n技术栈、维护状态与推荐理由：Python；BSD 风格许可证；2026-12-09 提交修复缺少 BitsPerComponent 的图像蒙版解码问题，未确认正式发布。成熟库。\n\n参考：https://github.com/py-pdf/pypdf\nhttps://github.com/py-pdf/pypdf/releases\nhttps://github.com/py-pdf/pypdf/commits/"
+  },
+  {
+    "name": "Rich",
+    "repo": "Textualize/rich",
+    "category": "开发者工具",
+    "description": "Python 终端格式化与可视化输出库",
+    "first_seen": "2026-12-11",
+    "overview": "通过 Python API 将普通终端输出渲染为带样式的文本、表格、进度条和异常堆栈，不需要开发完整 TUI。",
+    "features": [
+      "彩色文本与语法高亮",
+      "表格和进度条",
+      "Markdown 渲染",
+      "异常堆栈和对象检查"
+    ],
+    "use_cases": [
+      "批处理脚本显示进度和失败统计",
+      "开发 CLI 日志与调试输出",
+      "在 Jupyter 中展示结构化结果"
+    ],
+    "requirements": "Python 3.8+，支持 Windows、Linux、macOS；pip install rich。",
+    "report_text": "通过 Python API 将普通终端输出渲染为带样式的文本、表格、进度条和异常堆栈，不需要开发完整 TUI。\n\n核心功能：彩色文本与语法高亮；表格和进度条；Markdown 渲染；异常堆栈和对象检查\n\n应用场景：批处理脚本显示进度和失败统计；开发 CLI 日志与调试输出；在 Jupyter 中展示结构化结果\n\n运行条件：Python 3.8+，支持 Windows、Linux、macOS；pip install rich。\n\n技术栈、成熟度与推荐理由：Python；MIT；成熟经典工具。2026-11-07 主线提交更新类型标注。适合已有 Python 脚本的低成本输出改造。\n\n参考：https://github.com/Textualize/rich\nhttps://github.com/Textualize/rich/commit/3a109ccdffe5b2d0e30684a304fbd388e99ce57b\nhttps://github.com/Textualize/rich/releases"
+  },
+  {
+    "name": "Ninja",
+    "repo": "ninja-build/ninja",
+    "category": "开发者工具",
+    "description": "面向快速增量编译的构建执行器",
+    "first_seen": "2026-12-11",
+    "overview": "读取构建规则和依赖关系，只执行需要重建的目标；通常由 CMake 等上层工具生成 build.ninja。",
+    "features": [
+      "依赖驱动增量构建",
+      "并行执行编译任务",
+      "支持 CMake 生成构建规则",
+      "跨平台独立二进制"
+    ],
+    "use_cases": [
+      "编译 C/C++ 原生依赖",
+      "构建嵌入式或本地 AI 项目",
+      "减少重复编译耗时"
+    ],
+    "requirements": "需要对应编译器及构建规则；Windows 可下载发行二进制。",
+    "report_text": "读取构建规则和依赖关系，只执行需要重建的目标；通常由 CMake 等上层工具生成 build.ninja。\n\n核心功能：依赖驱动增量构建；并行执行编译任务；支持 CMake 生成构建规则；跨平台独立二进制\n\n应用场景：编译 C/C++ 原生依赖；构建嵌入式或本地 AI 项目；减少重复编译耗时\n\n运行条件：需要对应编译器及构建规则；Windows 可下载发行二进制。\n\n技术栈、成熟度与推荐理由：C++；Apache-2.0（COPYING）。2026-12-10 主线合并减少解析构建语句时的路径分配；未确认进入正式版。经典工具近期有具体性能相关改动。\n\n参考：https://github.com/ninja-build/ninja\nhttps://github.com/ninja-build/ninja/commit/936d322f8da93e9fa3a9988f89c124044bac5521\nhttps://github.com/ninja-build/ninja/releases"
+  },
+  {
+    "name": "llm-fragments-github",
+    "repo": "simonw/llm-fragments-github",
+    "category": "AI 工具",
+    "description": "将 GitHub 仓库、Issue 和 PR 导入 LLM 上下文",
+    "first_seen": "2026-12-11",
+    "overview": "作为 LLM CLI 插件，按 fragment 引用获取仓库文本、Issue Markdown 或 PR 差异，供模型分析。",
+    "features": [
+      "加载仓库文本文件",
+      "加载 Issue 内容",
+      "加载 PR 文本与 diff",
+      "尝试展开代码链接"
+    ],
+    "use_cases": [
+      "分析陌生开源项目",
+      "辅助 Issue 实现方案",
+      "审查 PR 变更"
+    ],
+    "requirements": "需安装 LLM CLI 和插件：llm install llm-fragments-github；模型需有足够上下文；私有仓库需要授权令牌。",
+    "report_text": "作为 LLM CLI 插件，按 fragment 引用获取仓库文本、Issue Markdown 或 PR 差异，供模型分析。\n\n核心功能：加载仓库文本文件；加载 Issue 内容；加载 PR 文本与 diff；尝试展开代码链接\n\n应用场景：分析陌生开源项目；辅助 Issue 实现方案；审查 PR 变更\n\n运行条件：需安装 LLM CLI 和插件：llm install llm-fragments-github；模型需有足够上下文；私有仓库需要授权令牌。\n\n技术栈、成熟度与推荐理由：Python；Apache-2.0。主线最后核实提交为 2025-06-19 文档拼写修正，维护较慢；适合专项用途，不应假定持续活跃。大仓库可能超出上下文，需检查敏感信息。\n\n参考：https://github.com/simonw/llm-fragments-github\nhttps://github.com/simonw/llm-fragments-github/commit/20d6d0a00234bbc3cadcfb1a320898a81dd1ef87\nhttps://github.com/simonw/llm-fragments-github/releases"
+  },
+  {
+    "name": "changedetection.io",
+    "repo": "dgtlmoon/changedetection.io",
+    "category": "自动化",
+    "description": "自托管网页变化监控与智能通知",
+    "first_seen": "2026-12-10",
+    "overview": "定期获取网页并比较历史内容，可指定关注区域和触发条件，接入模型生成摘要或判断变化是否符合意图。",
+    "features": [
+      "网页内容差异比较",
+      "Playwright 动态页面与可视化选择",
+      "自然语言条件过滤与摘要",
+      "多渠道通知",
+      "MCP 接入"
+    ],
+    "use_cases": [
+      "跟踪软件发布和公开公告",
+      "监控价格及库存",
+      "监控无 RSS 的网页"
+    ],
+    "requirements": "可通过 Docker 自托管；动态页面需浏览器服务；AI 功能需配置模型接口。",
+    "report_text": "定期获取网页并比较历史内容，可指定关注区域和触发条件，接入模型生成摘要或判断变化是否符合意图。\n\n核心功能：网页内容差异比较；Playwright 动态页面与可视化选择；自然语言条件过滤与摘要；多渠道通知；MCP 接入\n\n应用场景：跟踪软件发布和公开公告；监控价格及库存；监控无 RSS 的网页\n\n运行条件：可通过 Docker 自托管；动态页面需浏览器服务；AI 功能需配置模型接口。\n\n技术栈、成熟度与推荐理由：Python；Apache-2.0。2026-12-11 主线仍有主题依赖修正；AI 功能见 README，正式版本状态未核实。适合长期信息监控，模型判断可能出错。\n\n参考：https://github.com/dgtlmoon/changedetection.io\nhttps://github.com/dgtlmoon/changedetection.io/commit/2dbbed43dccce46f39d15c2e7747c8b0560d36a6\nhttps://github.com/dgtlmoon/changedetection.io/releases"
+  },
+  {
+    "name": "Lazydocker",
+    "repo": "jesseduffield/lazydocker",
+    "category": "开发者工具",
+    "description": "Docker 与 Compose 的终端管理界面",
+    "first_seen": "2026-12-10",
+    "overview": "通过 Go 编写的 TUI 集中展示容器、镜像、日志和资源信息，减少重复输入 Docker 命令。",
+    "features": [
+      "容器和 Compose 服务列表",
+      "查看容器日志",
+      "资源使用监控",
+      "交互式容器管理"
+    ],
+    "use_cases": [
+      "排查自托管服务启动问题",
+      "管理本地开发容器",
+      "查看多个服务运行状态"
+    ],
+    "requirements": "需要可访问的 Docker Engine；安装对应平台发行包。",
+    "report_text": "通过 Go 编写的 TUI 集中展示容器、镜像、日志和资源信息，减少重复输入 Docker 命令。\n\n核心功能：容器和 Compose 服务列表；查看容器日志；资源使用监控；交互式容器管理\n\n应用场景：排查自托管服务启动问题；管理本地开发容器；查看多个服务运行状态\n\n运行条件：需要可访问的 Docker Engine；安装对应平台发行包。\n\n技术栈、成熟度与推荐理由：Go；MIT。2026-11-15 主线为 README 修改，不能据此断言功能开发活跃。成熟专项工具。\n\n参考：https://github.com/jesseduffield/lazydocker\nhttps://github.com/jesseduffield/lazydocker/commit/596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb\nhttps://github.com/jesseduffield/lazydocker/releases"
+  },
+  {
+    "name": "Gum",
+    "repo": "charmbracelet/gum",
+    "category": "开发者工具",
+    "description": "为 Shell 脚本添加终端交互组件",
+    "first_seen": "2026-12-10",
+    "overview": "将选择菜单、输入框、确认和加载动画封装为独立命令，通过标准输出和退出状态与脚本组合。",
+    "features": [
+      "选择菜单与模糊过滤",
+      "文件选择和文本输入",
+      "确认提示与加载动画",
+      "表格、样式和日志"
+    ],
+    "use_cases": [
+      "建立 CLI 工具统一入口",
+      "制作交互式批处理脚本",
+      "简化项目初始化"
+    ],
+    "requirements": "Windows 可用 winget install charmbracelet.gum；需了解所在 Shell 的变量和管道语法。",
+    "report_text": "将选择菜单、输入框、确认和加载动画封装为独立命令，通过标准输出和退出状态与脚本组合。\n\n核心功能：选择菜单与模糊过滤；文件选择和文本输入；确认提示与加载动画；表格、样式和日志\n\n应用场景：建立 CLI 工具统一入口；制作交互式批处理脚本；简化项目初始化\n\n运行条件：Windows 可用 winget install charmbracelet.gum；需了解所在 Shell 的变量和管道语法。\n\n技术栈、成熟度与推荐理由：Go；MIT。2026-11-20 主线修复 nightly CI；README 提供 v2 安装路径，正式发布状态未核实。\n\n参考：https://github.com/charmbracelet/gum\nhttps://github.com/charmbracelet/gum/commit/b4a8eceee6552a61d683934ff736b998e3d4c80b\nhttps://github.com/charmbracelet/gum/releases"
+  },
+  {
+    "name": "strip-tags",
+    "repo": "simonw/strip-tags",
+    "category": "文档处理",
+    "description": "按 CSS 选择器清理 HTML 并保留必要结构",
+    "first_seen": "2026-12-10",
+    "overview": "从已获取的 HTML 中提取指定区域、移除标签或保留标题等结构，减少传给模型的冗余内容。",
+    "features": [
+      "CSS 选择器提取与排除",
+      "保留指定标签",
+      "压缩空白",
+      "CLI 与 Python API"
+    ],
+    "use_cases": [
+      "网页资料预处理",
+      "Agent 检索内容清理",
+      "技术文档文本提取"
+    ],
+    "requirements": "Python；pip install strip-tags；需自行获取 HTML，不负责 JavaScript 渲染。",
+    "report_text": "从已获取的 HTML 中提取指定区域、移除标签或保留标题等结构，减少传给模型的冗余内容。\n\n核心功能：CSS 选择器提取与排除；保留指定标签；压缩空白；CLI 与 Python API\n\n应用场景：网页资料预处理；Agent 检索内容清理；技术文档文本提取\n\n运行条件：Python；pip install strip-tags；需自行获取 HTML，不负责 JavaScript 渲染。\n\n技术栈、成熟度与推荐理由：Python；Apache-2.0。2025-02-28 主线为 0.6 发布提交，维护较慢；功能范围小且明确。\n\n参考：https://github.com/simonw/strip-tags\nhttps://github.com/simonw/strip-tags/commit/868072957a9502a741b1ca947a992a988f58dc2e\nhttps://github.com/simonw/strip-tags/releases"
   }
 ]
