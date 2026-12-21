@@ -1459,5 +1459,107 @@
     ],
     "requirements": "Python；pip install strip-tags；需自行获取 HTML，不负责 JavaScript 渲染。",
     "report_text": "从已获取的 HTML 中提取指定区域、移除标签或保留标题等结构，减少传给模型的冗余内容。\n\n核心功能：CSS 选择器提取与排除；保留指定标签；压缩空白；CLI 与 Python API\n\n应用场景：网页资料预处理；Agent 检索内容清理；技术文档文本提取\n\n运行条件：Python；pip install strip-tags；需自行获取 HTML，不负责 JavaScript 渲染。\n\n技术栈、成熟度与推荐理由：Python；Apache-2.0。2025-02-28 主线为 0.6 发布提交，维护较慢；功能范围小且明确。\n\n参考：https://github.com/simonw/strip-tags\nhttps://github.com/simonw/strip-tags/commit/868072957a9502a741b1ca947a992a988f58dc2e\nhttps://github.com/simonw/strip-tags/releases"
+  },
+  {
+    "name": "Vega-Altair",
+    "repo": "vega/altair",
+    "category": "开发者工具",
+    "description": "声明式 Python 统计可视化库",
+    "first_seen": "2026-12-21",
+    "overview": "基于 Vega-Lite JSON 规范描述数据、图形编码和交互，而非手工绘制图元。",
+    "features": [
+      "声明式图表",
+      "交互选择与联动过滤",
+      "HTML及图片导出",
+      "JSON规范序列化"
+    ],
+    "use_cases": [
+      "实验数据可视化",
+      "模型评估报告",
+      "交互式教学图表"
+    ],
+    "requirements": "Python，pip install altair；部分导出需要额外依赖。",
+    "report_text": "基于 Vega-Lite JSON 规范描述数据、图形编码和交互，而非手工绘制图元。\n功能：声明式图表；交互选择与联动过滤；HTML及图片导出；JSON规范序列化\n应用：实验数据可视化；模型评估报告；交互式教学图表\n运行条件与技术栈：Python，pip install altair；部分导出需要额外依赖。\n维护与许可证：BSD-3-Clause；发行页可见 6.3.0，具备文档和测试体系；最新提交日期未核实。\n推荐理由：声明式 Python 统计可视化库，可作为专项工具减少重复开发。\n参考：https://github.com/vega/altair\nhttps://github.com/vega/altair/releases"
+  },
+  {
+    "name": "Fil",
+    "repo": "pythonspeed/filprofiler",
+    "category": "开发者工具",
+    "description": "定位 Python 数据处理的峰值内存来源",
+    "first_seen": "2026-12-21",
+    "overview": "分析内存峰值时仍存在的分配及其调用位置，适合定位数据处理中的内存瓶颈。",
+    "features": [
+      "峰值内存分析",
+      "定位分配调用位置",
+      "追踪原生内存分配",
+      "Jupyter支持"
+    ],
+    "use_cases": [
+      "批量文档处理内存排查",
+      "NumPy和Pandas优化"
+    ],
+    "requirements": "Linux/macOS，CPython 3.9+；Windows 可考虑 WSL，未实测。",
+    "report_text": "分析内存峰值时仍存在的分配及其调用位置，适合定位数据处理中的内存瓶颈。\n功能：峰值内存分析；定位分配调用位置；追踪原生内存分配；Jupyter支持\n应用：批量文档处理内存排查；NumPy和Pandas优化\n运行条件与技术栈：Linux/macOS，CPython 3.9+；Windows 可考虑 WSL，未实测。\n维护与许可证：Apache-2.0；有测试和更新日志，最新发行日期未核实。\n推荐理由：定位 Python 数据处理的峰值内存来源，可作为专项工具减少重复开发。\n参考：https://github.com/pythonspeed/filprofiler\nhttps://github.com/pythonspeed/filprofiler/releases"
+  },
+  {
+    "name": "pytest-sentry",
+    "repo": "getsentry/pytest-sentry",
+    "category": "开发者工具",
+    "description": "记录偶发测试失败及测试性能",
+    "first_seen": "2026-12-21",
+    "overview": "将 pytest 重试中出现的偶发失败发送至 Sentry，使最终通过的 CI 不会掩盖不稳定测试。",
+    "features": [
+      "记录偶发失败",
+      "可选上报全部失败",
+      "测试与fixture性能追踪",
+      "采样率配置"
+    ],
+    "use_cases": [
+      "CI偶发故障追踪",
+      "测试性能分析"
+    ],
+    "requirements": "Python 3.13+、pytest、pytest-rerunfailures 和 Sentry 项目；注意上报数据隐私。",
+    "report_text": "将 pytest 重试中出现的偶发失败发送至 Sentry，使最终通过的 CI 不会掩盖不稳定测试。\n功能：记录偶发失败；可选上报全部失败；测试与fixture性能追踪；采样率配置\n应用：CI偶发故障追踪；测试性能分析\n运行条件与技术栈：Python 3.13+、pytest、pytest-rerunfailures 和 Sentry 项目；注意上报数据隐私。\n维护与许可证：BSD-2-Clause；约56 Stars（近期网页快照），有测试与CI配置；非官方产品，最新提交日期未核实。\n推荐理由：记录偶发测试失败及测试性能，可作为专项工具减少重复开发。\n参考：https://github.com/getsentry/pytest-sentry\nhttps://github.com/getsentry/pytest-sentry/releases"
+  },
+  {
+    "name": "Promptfoo",
+    "repo": "promptfoo/promptfoo",
+    "category": "AI 工具",
+    "description": "自动化评估提示词、Agent 与 RAG",
+    "first_seen": "2026-12-21",
+    "overview": "以声明式测试配置运行模型和断言，对比不同提示词及模型输出，并接入持续集成。",
+    "features": [
+      "多模型比较",
+      "规则断言",
+      "模型评分",
+      "CI集成"
+    ],
+    "use_cases": [
+      "提示词回归测试",
+      "Agent输出质量评估",
+      "RAG测试"
+    ],
+    "requirements": "Node.js及模型接口；付费接口可能产生费用。",
+    "report_text": "以声明式测试配置运行模型和断言，对比不同提示词及模型输出，并接入持续集成。\n功能：多模型比较；规则断言；模型评分；CI集成\n应用：提示词回归测试；Agent输出质量评估；RAG测试\n运行条件与技术栈：Node.js及模型接口；付费接口可能产生费用。\n维护与许可证：MIT；前期报告已核实发行历史，本次确认仓库可访问；属于历史补录。\n推荐理由：自动化评估提示词、Agent 与 RAG，可作为专项工具减少重复开发。\n参考：https://github.com/promptfoo/promptfoo\nhttps://github.com/promptfoo/promptfoo/releases"
+  },
+  {
+    "name": "markdownlint-cli2",
+    "repo": "DavidAnson/markdownlint-cli2",
+    "category": "文档处理",
+    "description": "批量检查 Markdown 格式",
+    "first_seen": "2026-12-21",
+    "overview": "通过 markdownlint 规则与配置文件批量检查 Markdown，支持部分自动修复，但不能验证事实或公式。",
+    "features": [
+      "批量文件匹配",
+      "格式规则配置",
+      "部分自动修复",
+      "CI集成"
+    ],
+    "use_cases": [
+      "检查生成文档",
+      "维护README规范"
+    ],
+    "requirements": "Node.js或相应容器环境。",
+    "report_text": "通过 markdownlint 规则与配置文件批量检查 Markdown，支持部分自动修复，但不能验证事实或公式。\n功能：批量文件匹配；格式规则配置；部分自动修复；CI集成\n应用：检查生成文档；维护README规范\n运行条件与技术栈：Node.js或相应容器环境。\n维护与许可证：MIT；具备文档和发行体系，最新提交日期未核实；历史补录。\n推荐理由：批量检查 Markdown 格式，可作为专项工具减少重复开发。\n参考：https://github.com/DavidAnson/markdownlint-cli2\nhttps://github.com/DavidAnson/markdownlint-cli2/releases"
   }
 ]
