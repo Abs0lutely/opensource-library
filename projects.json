@@ -1919,8 +1919,8 @@
       "建立代码知识库"
     ],
     "requirements": "Python；按 README 安装 divengine-pyvault",
-    "report_text": "【历史候选补录，非原周报原文】分析 Python AST，将模块、类、函数、调用和继承关系整理为 Markdown。\n\n主要功能：AST 静态分析；Obsidian Wiki 链接；结构化文档。\n\n实际使用场景：拆解陌生 Python 仓库；建立代码知识库。\n\n上手条件与注意事项：Python；按 README 安装 divengine-pyvault。\n\n核验依据：https://github.com/divengine/pyvault（2026-12-25）。历史原文未完整取得，未伪造原文。",
-    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+    "report_text": "【2026-12-24 周报脱敏整理及后续仓库核验】分析 Python AST，将模块、类、函数、调用和继承关系整理为 Markdown。\n\n主要功能：AST 静态分析；Obsidian Wiki 链接；结构化文档。\n\n实际使用场景：拆解陌生 Python 仓库；建立代码知识库。\n\n上手条件与注意事项：Python；按 README 安装 divengine-pyvault。\n\n核验依据：https://github.com/divengine/pyvault（2026-12-25）。依据可访问的当期项目报告内容脱敏整理，补充后续公开仓库核验，不是逐字原文。\n\n推荐理由：静态分析可作为理解陌生 Python 项目的可检查依据，便于追踪模块和类、函数之间的依赖与继承关系，也适用于大型代码库的交接。安装：pip install divengine-pyvault；根据仓库说明将源码目录转换为 Obsidian 可读的 Markdown。原报告已确认 MIT 许可证和 README；Stars、最新发行日期及复杂项目解析精度未核实。AST 不能完整还原所有动态调用。\n相关资料：https://github.com/divengine/pyvault/issues\nhttps://github.com/divengine/pyvault/releases",
+    "report_source": "2026-12-24 周报项目内容脱敏整理；2026-12-25 公开仓库复核（非逐字原文）"
   },
   {
     "name": "Techwright",
@@ -1939,8 +1939,8 @@
       "为同一文档生成多种交付格式"
     ],
     "requirements": "Python 3.10+；Docker/Pandoc 等依赖；Windows 推荐 WSL2",
-    "report_text": "【历史候选补录，非原周报原文】原 py-doc 项目迁移后的仓库，提供 Markdown 技术文档转换和检查工作流。\n\n主要功能：Word/PPT/PDF/HTML 及站点输出；文档 lint；C4 图。\n\n实际使用场景：整理技术报告；为同一文档生成多种交付格式。\n\n上手条件与注意事项：Python 3.10+；Docker/Pandoc 等依赖；Windows 推荐 WSL2。\n\n核验依据：https://github.com/markbac/techwright（2026-12-25）。历史原文未完整取得，未伪造原文。",
-    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+    "report_text": "【2026-12-24 周报脱敏整理及后续仓库核验】原 py-doc 项目迁移后的仓库，提供 Markdown 技术文档转换和检查工作流。\n\n主要功能：Word/PPT/PDF/HTML 及站点输出；文档 lint；C4 图。\n\n实际使用场景：整理技术报告；为同一文档生成多种交付格式。\n\n上手条件与注意事项：Python 3.10+；Docker/Pandoc 等依赖；Windows 推荐 WSL2。\n\n核验依据：https://github.com/markbac/techwright（2026-12-25）。依据可访问的当期项目报告内容脱敏整理，补充后续公开仓库核验，不是逐字原文。\n\n推荐理由：以单份 Markdown 源文件生成多种交付形式，可减少重复维护报告、幻灯片与网站内容的成本。原报告还指出其文档检查、架构模型和实时预览能力。需要 Docker、Pandoc 等构建工具，Windows 可使用 WSL2；当前仓库已由 py-doc 迁移为 Techwright。原报告认为社区验证有限，最新提交、许可证和成熟度仍需持续核验，不建议未测试即用于正式交付。\n相关资料：https://github.com/markbac/techwright",
+    "report_source": "2026-12-24 周报项目内容脱敏整理；2026-12-25 公开仓库复核（非逐字原文）"
   },
   {
     "name": "Jupyter Book",
@@ -1959,8 +1959,8 @@
       "发表可复现实验笔记"
     ],
     "requirements": "遵循当前版本安装指南；旧 Sphinx v1 与新版本有差异",
-    "report_text": "【历史候选补录，非原周报原文】用 Markdown 和 Notebook 组织可执行的技术书籍与文档。\n\n主要功能：代码执行和缓存；公式及引用；网站与 PDF 输出。\n\n实际使用场景：制作教材网站；发表可复现实验笔记。\n\n上手条件与注意事项：遵循当前版本安装指南；旧 Sphinx v1 与新版本有差异。\n\n核验依据：https://github.com/jupyter-book/jupyter-book（2026-12-25）。历史原文未完整取得，未伪造原文。",
-    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+    "report_text": "【2026-12-24 周报脱敏整理及后续仓库核验】用 Markdown 和 Notebook 组织可执行的技术书籍与文档。\n\n主要功能：代码执行和缓存；公式及引用；网站与 PDF 输出。\n\n实际使用场景：制作教材网站；发表可复现实验笔记。\n\n上手条件与注意事项：遵循当前版本安装指南；旧 Sphinx v1 与新版本有差异。\n\n核验依据：https://github.com/jupyter-book/jupyter-book（2026-12-25）。依据可访问的当期项目报告内容脱敏整理，补充后续公开仓库核验，不是逐字原文。\n\n推荐理由：适合制作以文字、公式、交互代码、图表及交叉引用为主的科学与工程教材；亦可出版 PDF。项目属于 Jupyter 生态，具有公开文档与治理机制。旧版 Sphinx 架构与当前版本不能直接混用教程。构建前先确认版本及安装依赖。\n官方文档：https://jupyterbook.org/\n发行记录：https://github.com/jupyter-book/jupyter-book/releases",
+    "report_source": "2026-12-24 周报项目内容脱敏整理；2026-12-25 公开仓库复核（非逐字原文）"
   },
   {
     "name": "pdoc",
@@ -1979,8 +1979,8 @@
       "浏览陌生代码接口"
     ],
     "requirements": "Python 3.10+；会导入模块，注意导入副作用",
-    "report_text": "【历史候选补录，非原周报原文】根据 docstring 和类型注解生成 HTML API 文档，提供开发预览。\n\n主要功能：模块文档；类型注解；实时预览。\n\n实际使用场景：为内部工具自动生成 API 说明；浏览陌生代码接口。\n\n上手条件与注意事项：Python 3.10+；会导入模块，注意导入副作用。\n\n核验依据：https://github.com/mitmproxy/pdoc（2026-12-25）。历史原文未完整取得，未伪造原文。",
-    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+    "report_text": "【2026-12-24 周报脱敏整理及后续仓库核验】根据 docstring 和类型注解生成 HTML API 文档，提供开发预览。\n\n主要功能：模块文档；类型注解；实时预览。\n\n实际使用场景：为内部工具自动生成 API 说明；浏览陌生代码接口。\n\n上手条件与注意事项：Python 3.10+；会导入模块，注意导入副作用。\n\n核验依据：https://github.com/mitmproxy/pdoc（2026-12-25）。依据可访问的当期项目报告内容脱敏整理，补充后续公开仓库核验，不是逐字原文。\n\n推荐理由：从函数签名、类型注解和文档字符串自动生产可浏览的 API 文档，支持 Markdown 文档字符串、标识符链接、HTML 模板和预览。适用于 Python 库、后端服务和自动化脚本。安装 pip install pdoc；示例 pdoc ./my_project -o ./docs。原报告确认公开文档、许可证和问题跟踪机制，最新 Release 尚未核实。因涉及导入模块，不宜直接处理不可信代码。\n官方文档：https://pdoc.dev/\n发行记录：https://github.com/mitmproxy/pdoc/releases",
+    "report_source": "2026-12-24 周报项目内容脱敏整理；2026-12-25 公开仓库复核（非逐字原文）"
   },
   {
     "name": "pydoc-markdown",
@@ -1999,8 +1999,8 @@
       "自动文档构建"
     ],
     "requirements": "Python 3.10+；项目维护为尽力维护，使用前确认兼容性",
-    "report_text": "【历史候选补录，非原周报原文】静态解析 Python 源码和 docstring，输出适于文档网站的 Markdown。\n\n主要功能：无需导入模块；文档字符串解析；静态网站集成。\n\n实际使用场景：为有运行副作用的软件提取文档；自动文档构建。\n\n上手条件与注意事项：Python 3.10+；项目维护为尽力维护，使用前确认兼容性。\n\n核验依据：https://github.com/NiklasRosenstein/pydoc-markdown（2026-12-25）。历史原文未完整取得，未伪造原文。",
-    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+    "report_text": "【2026-12-24 周报脱敏整理及后续仓库核验】静态解析 Python 源码和 docstring，输出适于文档网站的 Markdown。\n\n主要功能：无需导入模块；文档字符串解析；静态网站集成。\n\n实际使用场景：为有运行副作用的软件提取文档；自动文档构建。\n\n上手条件与注意事项：Python 3.10+；项目维护为尽力维护，使用前确认兼容性。\n\n核验依据：https://github.com/NiklasRosenstein/pydoc-markdown（2026-12-25）。依据可访问的当期项目报告内容脱敏整理，补充后续公开仓库核验，不是逐字原文。\n\n推荐理由：相较需要导入模块的 pdoc，静态解析源码能避免执行导入副作用，适合批量整理未知项目接口。支持 Google、Sphinx、NumPy 文档字符串，可与 MkDocs、Hugo、Docusaurus 等静态站配合。安装 pipx install pydoc-markdown。项目说明为尽力维护模式，MkDocs 用户可比较 mkdocstrings。原报告未核实许可证和最新发行日期。\n官方文档：https://niklasrosenstein.github.io/pydoc-markdown/\n发行记录：https://github.com/NiklasRosenstein/pydoc-markdown/releases",
+    "report_source": "2026-12-24 周报项目内容脱敏整理；2026-12-25 公开仓库复核（非逐字原文）"
   },
   {
     "name": "Zensical",
@@ -2019,7 +2019,7 @@
       "发布个人技术知识库"
     ],
     "requirements": "按官方文档安装；迁移前核对 MkDocs 插件兼容性",
-    "report_text": "【历史候选补录，非原周报原文】Material for MkDocs 团队开发的文档站生成工具。\n\n主要功能：Markdown 内容；搜索；可定制站点。\n\n实际使用场景：构建项目手册；发布个人技术知识库。\n\n上手条件与注意事项：按官方文档安装；迁移前核对 MkDocs 插件兼容性。\n\n核验依据：https://github.com/zensical/zensical（2026-12-25）。历史原文未完整取得，未伪造原文。",
-    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+    "report_text": "【2026-12-24 周报脱敏整理及后续仓库核验】Material for MkDocs 团队开发的文档站生成工具。\n\n主要功能：Markdown 内容；搜索；可定制站点。\n\n实际使用场景：构建项目手册；发布个人技术知识库。\n\n上手条件与注意事项：按官方文档安装；迁移前核对 MkDocs 插件兼容性。\n\n核验依据：https://github.com/zensical/zensical（2026-12-25）。依据可访问的当期项目报告内容脱敏整理，补充后续公开仓库核验，不是逐字原文。\n\n推荐理由：适合开发者手册、在线教材与技术知识库，值得观察其对传统文档工具生态的改进；原报告将其列为近期仍有开发活动的候选，而非已经验证的重大突破。当前已核验公开仓库资料；具体最新发行日期、性能、插件兼容性和维护成熟度仍需进一步确认，现有稳定网站不宜未经测试即迁移。\n官方网站：https://zensical.org/\n发行记录：https://github.com/zensical/zensical/releases",
+    "report_source": "2026-12-24 周报项目内容脱敏整理；2026-12-25 公开仓库复核（非逐字原文）"
   }
 ]
