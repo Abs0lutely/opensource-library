@@ -143,7 +143,7 @@
     "description": "PDF提取与拆分",
     "category": "文档",
     "first_seen": "2026-11-30",
-    "overview": "通过 Python 读取、渲染和修改 PDF 等文档。",
+    "overview": "通过 Python 读取、渲染和修改 PDF 等文档。\n补充（2026-12-25）：历史候选 PyMuPDF4LLM 的独立仓库现说明它为空兼容包，相关能力已并入 PyMuPDF 2.x，故保留此项目主记录，避免重复卡片。具体版本和使用方式以官方仓库为准。",
     "features": [
       "文本提取",
       "页面渲染",
@@ -1561,5 +1561,465 @@
     ],
     "requirements": "Node.js或相应容器环境。",
     "report_text": "通过 markdownlint 规则与配置文件批量检查 Markdown，支持部分自动修复，但不能验证事实或公式。\n功能：批量文件匹配；格式规则配置；部分自动修复；CI集成\n应用：检查生成文档；维护README规范\n运行条件与技术栈：Node.js或相应容器环境。\n维护与许可证：MIT；具备文档和发行体系，最新提交日期未核实；历史补录。\n推荐理由：批量检查 Markdown 格式，可作为专项工具减少重复开发。\n参考：https://github.com/DavidAnson/markdownlint-cli2\nhttps://github.com/DavidAnson/markdownlint-cli2/releases"
+  },
+  {
+    "name": "pdfly",
+    "repo": "py-pdf/pdfly",
+    "description": "PDF 命令行处理",
+    "category": "Python",
+    "first_seen": "2026-12-14",
+    "overview": "面向脚本和终端的 PDF 操作工具，基于 pypdf。",
+    "features": [
+      "合并及拆分 PDF",
+      "旋转页面",
+      "提取内容和压缩"
+    ],
+    "use_cases": [
+      "批量整理教材资料",
+      "在脚本中自动处理 PDF"
+    ],
+    "requirements": "Python 环境；按仓库说明安装；保留原 PDF",
+    "report_text": "【历史候选补录，非原周报原文】面向脚本和终端的 PDF 操作工具，基于 pypdf。\n\n主要功能：合并及拆分 PDF；旋转页面；提取内容和压缩。\n\n实际使用场景：批量整理教材资料；在脚本中自动处理 PDF。\n\n上手条件与注意事项：Python 环境；按仓库说明安装；保留原 PDF。\n\n核验依据：https://github.com/py-pdf/pdfly（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-14 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "pipx",
+    "repo": "pypa/pipx",
+    "description": "隔离安装 Python 命令行程序",
+    "category": "Python",
+    "first_seen": "2026-12-14",
+    "overview": "为每个应用建立独立 Python 环境，并把可执行命令暴露给用户。",
+    "features": [
+      "隔离依赖",
+      "安装和运行 CLI",
+      "管理应用升级"
+    ],
+    "use_cases": [
+      "安装独立 Python 工具",
+      "避免污染开发环境"
+    ],
+    "requirements": "Python；当前源码要求 Python 3.11+，以发布版本要求为准",
+    "report_text": "【历史候选补录，非原周报原文】为每个应用建立独立 Python 环境，并把可执行命令暴露给用户。\n\n主要功能：隔离依赖；安装和运行 CLI；管理应用升级。\n\n实际使用场景：安装独立 Python 工具；避免污染开发环境。\n\n上手条件与注意事项：Python；当前源码要求 Python 3.11+，以发布版本要求为准。\n\n核验依据：https://github.com/pypa/pipx（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-14 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "zoxide",
+    "repo": "ajeetdsouza/zoxide",
+    "description": "智能目录跳转",
+    "category": "开发工具",
+    "first_seen": "2026-12-14",
+    "overview": "记录访问目录并按使用频率等因素排序，让终端快速跳转到常用目录。",
+    "features": [
+      "历史目录索引",
+      "模糊匹配",
+      "可配合 fzf 交互搜索"
+    ],
+    "use_cases": [
+      "频繁切换多个代码仓库",
+      "减少输入长路径"
+    ],
+    "requirements": "支持的 shell；可选 fzf",
+    "report_text": "【历史候选补录，非原周报原文】记录访问目录并按使用频率等因素排序，让终端快速跳转到常用目录。\n\n主要功能：历史目录索引；模糊匹配；可配合 fzf 交互搜索。\n\n实际使用场景：频繁切换多个代码仓库；减少输入长路径。\n\n上手条件与注意事项：支持的 shell；可选 fzf。\n\n核验依据：https://github.com/ajeetdsouza/zoxide（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-14 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "PyInstaller",
+    "repo": "pyinstaller/pyinstaller",
+    "description": "Python 程序打包",
+    "category": "Python",
+    "first_seen": "2026-12-14",
+    "overview": "分析 Python 程序及其依赖，生成可分发的应用包。",
+    "features": [
+      "单文件及单目录模式",
+      "收集运行依赖",
+      "支持多个操作系统"
+    ],
+    "use_cases": [
+      "分发桌面 Python 软件",
+      "交付独立工具"
+    ],
+    "requirements": "在目标操作系统构建；测试动态导入和资源文件",
+    "report_text": "【历史候选补录，非原周报原文】分析 Python 程序及其依赖，生成可分发的应用包。\n\n主要功能：单文件及单目录模式；收集运行依赖；支持多个操作系统。\n\n实际使用场景：分发桌面 Python 软件；交付独立工具。\n\n上手条件与注意事项：在目标操作系统构建；测试动态导入和资源文件。\n\n核验依据：https://github.com/pyinstaller/pyinstaller（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-14 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "SQLModel",
+    "repo": "fastapi/sqlmodel",
+    "description": "类型化 SQL 数据模型",
+    "category": "Python",
+    "first_seen": "2026-12-14",
+    "overview": "结合 SQLAlchemy 和 Pydantic，用 Python 类型声明数据库模型。",
+    "features": [
+      "ORM 模型",
+      "数据校验",
+      "类型提示"
+    ],
+    "use_cases": [
+      "Flask/FastAPI 等后端数据建模",
+      "减少重复模型定义"
+    ],
+    "requirements": "Python；SQLAlchemy 支持的数据库",
+    "report_text": "【历史候选补录，非原周报原文】结合 SQLAlchemy 和 Pydantic，用 Python 类型声明数据库模型。\n\n主要功能：ORM 模型；数据校验；类型提示。\n\n实际使用场景：Flask/FastAPI 等后端数据建模；减少重复模型定义。\n\n上手条件与注意事项：Python；SQLAlchemy 支持的数据库。\n\n核验依据：https://github.com/fastapi/sqlmodel（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-14 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "Xberg",
+    "repo": "xberg-io/xberg",
+    "description": "多格式文档内容提取",
+    "category": "文档处理",
+    "first_seen": "2026-12-15",
+    "overview": "Kreuzberg 的后续项目，使用 Rust 核心及多语言绑定处理文档。",
+    "features": [
+      "文本与表格提取",
+      "OCR",
+      "元数据解析"
+    ],
+    "use_cases": [
+      "教材批处理",
+      "构建检索和文档解析管线"
+    ],
+    "requirements": "按仓库文档选择语言绑定和 OCR 依赖；原 Kreuzberg 地址已迁移",
+    "report_text": "【历史候选补录，非原周报原文】Kreuzberg 的后续项目，使用 Rust 核心及多语言绑定处理文档。\n\n主要功能：文本与表格提取；OCR；元数据解析。\n\n实际使用场景：教材批处理；构建检索和文档解析管线。\n\n上手条件与注意事项：按仓库文档选择语言绑定和 OCR 依赖；原 Kreuzberg 地址已迁移。\n\n核验依据：https://github.com/xberg-io/xberg（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-15 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "OpenDataLoader PDF",
+    "repo": "opendataloader-project/opendataloader-pdf",
+    "description": "结构化 PDF 解析",
+    "category": "文档处理",
+    "first_seen": "2026-12-15",
+    "overview": "将 PDF 中的内容及布局转换成适合下游处理的结构化格式。",
+    "features": [
+      "Markdown/JSON/HTML",
+      "边界框",
+      "本地或混合处理"
+    ],
+    "use_cases": [
+      "解析教材和报告",
+      "为检索建立结构化数据"
+    ],
+    "requirements": "Java 11+；按需使用 Python、Node 或 Java 接口",
+    "report_text": "【历史候选补录，非原周报原文】将 PDF 中的内容及布局转换成适合下游处理的结构化格式。\n\n主要功能：Markdown/JSON/HTML；边界框；本地或混合处理。\n\n实际使用场景：解析教材和报告；为检索建立结构化数据。\n\n上手条件与注意事项：Java 11+；按需使用 Python、Node 或 Java 接口。\n\n核验依据：https://github.com/opendataloader-project/opendataloader-pdf（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-15 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "Espanso",
+    "repo": "espanso/espanso",
+    "description": "跨平台文本扩展",
+    "category": "效率工具",
+    "first_seen": "2026-12-17",
+    "overview": "识别用户输入的短关键词，自动展开为常用文本片段。",
+    "features": [
+      "全局文本替换",
+      "脚本扩展",
+      "本地配置"
+    ],
+    "use_cases": [
+      "输入常用命令",
+      "快速填写重复内容或模板"
+    ],
+    "requirements": "支持的桌面系统；按需配置触发词",
+    "report_text": "【历史候选补录，非原周报原文】识别用户输入的短关键词，自动展开为常用文本片段。\n\n主要功能：全局文本替换；脚本扩展；本地配置。\n\n实际使用场景：输入常用命令；快速填写重复内容或模板。\n\n上手条件与注意事项：支持的桌面系统；按需配置触发词。\n\n核验依据：https://github.com/espanso/espanso（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-17 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "EveryFind",
+    "repo": "kyo5uke/everyfind",
+    "description": "NTFS 文件名索引与搜索",
+    "category": "Windows",
+    "first_seen": "2026-12-22",
+    "overview": "利用 NTFS MFT 和 USN 日志建立内存索引，快速检索文件名。",
+    "features": [
+      "文件名索引",
+      "USN 更新",
+      "终端磁盘用量界面"
+    ],
+    "use_cases": [
+      "本地软件盘点",
+      "定位大型目录和文件"
+    ],
+    "requirements": "Windows 10/11 x86_64；NTFS；服务可能需要管理员权限",
+    "report_text": "【历史候选补录，非原周报原文】利用 NTFS MFT 和 USN 日志建立内存索引，快速检索文件名。\n\n主要功能：文件名索引；USN 更新；终端磁盘用量界面。\n\n实际使用场景：本地软件盘点；定位大型目录和文件。\n\n上手条件与注意事项：Windows 10/11 x86_64；NTFS；服务可能需要管理员权限。\n\n核验依据：https://github.com/kyo5uke/everyfind（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-22 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "usn-journal-rs",
+    "repo": "wangfu91/usn-journal-rs",
+    "description": "Rust USN 日志访问库",
+    "category": "Windows",
+    "first_seen": "2026-12-22",
+    "overview": "通过 Windows FSCTL 读取和枚举 NTFS/ReFS USN 日志记录。",
+    "features": [
+      "V2/V3 记录",
+      "枚举",
+      "路径解析"
+    ],
+    "use_cases": [
+      "增量文件扫描",
+      "追踪文件系统变化"
+    ],
+    "requirements": "Windows；Rust 1.88+；管理员权限；不等同原始 MFT 解析",
+    "report_text": "【历史候选补录，非原周报原文】通过 Windows FSCTL 读取和枚举 NTFS/ReFS USN 日志记录。\n\n主要功能：V2/V3 记录；枚举；路径解析。\n\n实际使用场景：增量文件扫描；追踪文件系统变化。\n\n上手条件与注意事项：Windows；Rust 1.88+；管理员权限；不等同原始 MFT 解析。\n\n核验依据：https://github.com/wangfu91/usn-journal-rs（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-22 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "ntfs-reader",
+    "repo": "kikijiki/ntfs-reader",
+    "description": "NTFS 原始元数据读取",
+    "category": "Windows",
+    "first_seen": "2026-12-22",
+    "overview": "用 Rust 读取 NTFS MFT/USN 元数据，支持流式或紧凑扫描。",
+    "features": [
+      "MFT 解析",
+      "USN",
+      "路径解析和尽力读取删除记录"
+    ],
+    "use_cases": [
+      "快速建立盘点索引",
+      "文件系统元数据分析"
+    ],
+    "requirements": "Windows NTFS；管理员权限；删除记录不保证可恢复",
+    "report_text": "【历史候选补录，非原周报原文】用 Rust 读取 NTFS MFT/USN 元数据，支持流式或紧凑扫描。\n\n主要功能：MFT 解析；USN；路径解析和尽力读取删除记录。\n\n实际使用场景：快速建立盘点索引；文件系统元数据分析。\n\n上手条件与注意事项：Windows NTFS；管理员权限；删除记录不保证可恢复。\n\n核验依据：https://github.com/kikijiki/ntfs-reader（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-22 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "usn-parser-rs",
+    "repo": "wangfu91/usn-parser-rs",
+    "description": "USN 日志命令行分析",
+    "category": "Windows",
+    "first_seen": "2026-12-22",
+    "overview": "提供 Windows NTFS/ReFS USN 日志的监控、查询和过滤工具。",
+    "features": [
+      "日志监控",
+      "历史查询与过滤",
+      "MFT 相关搜索"
+    ],
+    "use_cases": [
+      "分析文件变化",
+      "诊断增量扫描"
+    ],
+    "requirements": "Windows；管理员权限",
+    "report_text": "【历史候选补录，非原周报原文】提供 Windows NTFS/ReFS USN 日志的监控、查询和过滤工具。\n\n主要功能：日志监控；历史查询与过滤；MFT 相关搜索。\n\n实际使用场景：分析文件变化；诊断增量扫描。\n\n上手条件与注意事项：Windows；管理员权限。\n\n核验依据：https://github.com/wangfu91/usn-parser-rs（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-22 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "pywinauto",
+    "repo": "pywinauto/pywinauto",
+    "description": "Python Windows UI 自动化",
+    "category": "Windows",
+    "first_seen": "2026-12-22",
+    "overview": "通过 Win32 或 Microsoft UI Automation 控制桌面程序。",
+    "features": [
+      "控件定位",
+      "鼠标键盘操作",
+      "自动化测试"
+    ],
+    "use_cases": [
+      "测试桌面软件安装与交互",
+      "重复 GUI 工作流"
+    ],
+    "requirements": "Windows；Python；目标控件需可访问",
+    "report_text": "【历史候选补录，非原周报原文】通过 Win32 或 Microsoft UI Automation 控制桌面程序。\n\n主要功能：控件定位；鼠标键盘操作；自动化测试。\n\n实际使用场景：测试桌面软件安装与交互；重复 GUI 工作流。\n\n上手条件与注意事项：Windows；Python；目标控件需可访问。\n\n核验依据：https://github.com/pywinauto/pywinauto（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-22 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "FlaUI",
+    "repo": "FlaUI/FlaUI",
+    "description": ".NET Windows UI 自动化",
+    "category": "Windows",
+    "first_seen": "2026-12-22",
+    "overview": "封装 UIA2/UIA3，支持 WinForms、WPF 和 Win32 程序自动化。",
+    "features": [
+      "控件树",
+      "查询与操作",
+      "自动化测试"
+    ],
+    "use_cases": [
+      "桌面软件回归测试",
+      "验证界面交互"
+    ],
+    "requirements": "Windows；.NET；选择适合的 UIA 后端",
+    "report_text": "【历史候选补录，非原周报原文】封装 UIA2/UIA3，支持 WinForms、WPF 和 Win32 程序自动化。\n\n主要功能：控件树；查询与操作；自动化测试。\n\n实际使用场景：桌面软件回归测试；验证界面交互。\n\n上手条件与注意事项：Windows；.NET；选择适合的 UIA 后端。\n\n核验依据：https://github.com/FlaUI/FlaUI（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-22 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "python-devtools",
+    "repo": "samuelcolvin/python-devtools",
+    "description": "Python 调试辅助工具",
+    "category": "Python",
+    "first_seen": "2026-12-23",
+    "overview": "提供结构化调试输出，帮助查看变量、对象及调用位置。",
+    "features": [
+      "美化调试数据",
+      "文件/行号",
+      "对象检查"
+    ],
+    "use_cases": [
+      "分析复杂数据结构",
+      "开发阶段排错"
+    ],
+    "requirements": "Python 3.10+；pip 安装 devtools",
+    "report_text": "【历史候选补录，非原周报原文】提供结构化调试输出，帮助查看变量、对象及调用位置。\n\n主要功能：美化调试数据；文件/行号；对象检查。\n\n实际使用场景：分析复杂数据结构；开发阶段排错。\n\n上手条件与注意事项：Python 3.10+；pip 安装 devtools。\n\n核验依据：https://github.com/samuelcolvin/python-devtools（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-23 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "GitPython",
+    "repo": "gitpython-developers/GitPython",
+    "description": "Python Git 仓库操作库",
+    "category": "Python",
+    "first_seen": "2026-12-23",
+    "overview": "以 Python 接口访问 Git 仓库、提交、树、索引和引用。",
+    "features": [
+      "查询提交历史",
+      "读写索引和引用",
+      "调用 Git"
+    ],
+    "use_cases": [
+      "仓库巡检",
+      "项目管理与版本分析"
+    ],
+    "requirements": "Python；多数操作需要 Git CLI",
+    "report_text": "【历史候选补录，非原周报原文】以 Python 接口访问 Git 仓库、提交、树、索引和引用。\n\n主要功能：查询提交历史；读写索引和引用；调用 Git。\n\n实际使用场景：仓库巡检；项目管理与版本分析。\n\n上手条件与注意事项：Python；多数操作需要 Git CLI。\n\n核验依据：https://github.com/gitpython-developers/GitPython（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-23 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "best-of-python-dev",
+    "repo": "ml-tooling/best-of-python-dev",
+    "description": "Python 开发工具精选列表",
+    "category": "开发工具",
+    "first_seen": "2026-12-23",
+    "overview": "按类别整理 Python 开发工具，并自动汇集部分指标。",
+    "features": [
+      "分类目录",
+      "项目比较指标",
+      "工具发现"
+    ],
+    "use_cases": [
+      "发现测试、格式化和构建等工具",
+      "补充技术选型"
+    ],
+    "requirements": "浏览公开列表；排名不保证质量或适用性",
+    "report_text": "【历史候选补录，非原周报原文】按类别整理 Python 开发工具，并自动汇集部分指标。\n\n主要功能：分类目录；项目比较指标；工具发现。\n\n实际使用场景：发现测试、格式化和构建等工具；补充技术选型。\n\n上手条件与注意事项：浏览公开列表；排名不保证质量或适用性。\n\n核验依据：https://github.com/ml-tooling/best-of-python-dev（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-23 候选清单；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "PyVault",
+    "repo": "divengine/pyvault",
+    "description": "Python 源码知识库导出",
+    "category": "Python",
+    "first_seen": "2026-12-24",
+    "overview": "分析 Python AST，将模块、类、函数、调用和继承关系整理为 Markdown。",
+    "features": [
+      "AST 静态分析",
+      "Obsidian Wiki 链接",
+      "结构化文档"
+    ],
+    "use_cases": [
+      "拆解陌生 Python 仓库",
+      "建立代码知识库"
+    ],
+    "requirements": "Python；按 README 安装 divengine-pyvault",
+    "report_text": "【历史候选补录，非原周报原文】分析 Python AST，将模块、类、函数、调用和继承关系整理为 Markdown。\n\n主要功能：AST 静态分析；Obsidian Wiki 链接；结构化文档。\n\n实际使用场景：拆解陌生 Python 仓库；建立代码知识库。\n\n上手条件与注意事项：Python；按 README 安装 divengine-pyvault。\n\n核验依据：https://github.com/divengine/pyvault（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "Techwright",
+    "repo": "markbac/techwright",
+    "description": "技术文档多格式生成",
+    "category": "文档处理",
+    "first_seen": "2026-12-24",
+    "overview": "原 py-doc 项目迁移后的仓库，提供 Markdown 技术文档转换和检查工作流。",
+    "features": [
+      "Word/PPT/PDF/HTML 及站点输出",
+      "文档 lint",
+      "C4 图"
+    ],
+    "use_cases": [
+      "整理技术报告",
+      "为同一文档生成多种交付格式"
+    ],
+    "requirements": "Python 3.10+；Docker/Pandoc 等依赖；Windows 推荐 WSL2",
+    "report_text": "【历史候选补录，非原周报原文】原 py-doc 项目迁移后的仓库，提供 Markdown 技术文档转换和检查工作流。\n\n主要功能：Word/PPT/PDF/HTML 及站点输出；文档 lint；C4 图。\n\n实际使用场景：整理技术报告；为同一文档生成多种交付格式。\n\n上手条件与注意事项：Python 3.10+；Docker/Pandoc 等依赖；Windows 推荐 WSL2。\n\n核验依据：https://github.com/markbac/techwright（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "Jupyter Book",
+    "repo": "jupyter-book/jupyter-book",
+    "description": "交互式技术教材与书籍",
+    "category": "文档处理",
+    "first_seen": "2026-12-24",
+    "overview": "用 Markdown 和 Notebook 组织可执行的技术书籍与文档。",
+    "features": [
+      "代码执行和缓存",
+      "公式及引用",
+      "网站与 PDF 输出"
+    ],
+    "use_cases": [
+      "制作教材网站",
+      "发表可复现实验笔记"
+    ],
+    "requirements": "遵循当前版本安装指南；旧 Sphinx v1 与新版本有差异",
+    "report_text": "【历史候选补录，非原周报原文】用 Markdown 和 Notebook 组织可执行的技术书籍与文档。\n\n主要功能：代码执行和缓存；公式及引用；网站与 PDF 输出。\n\n实际使用场景：制作教材网站；发表可复现实验笔记。\n\n上手条件与注意事项：遵循当前版本安装指南；旧 Sphinx v1 与新版本有差异。\n\n核验依据：https://github.com/jupyter-book/jupyter-book（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "pdoc",
+    "repo": "mitmproxy/pdoc",
+    "description": "从 Python 代码生成 API 文档",
+    "category": "Python",
+    "first_seen": "2026-12-24",
+    "overview": "根据 docstring 和类型注解生成 HTML API 文档，提供开发预览。",
+    "features": [
+      "模块文档",
+      "类型注解",
+      "实时预览"
+    ],
+    "use_cases": [
+      "为内部工具自动生成 API 说明",
+      "浏览陌生代码接口"
+    ],
+    "requirements": "Python 3.10+；会导入模块，注意导入副作用",
+    "report_text": "【历史候选补录，非原周报原文】根据 docstring 和类型注解生成 HTML API 文档，提供开发预览。\n\n主要功能：模块文档；类型注解；实时预览。\n\n实际使用场景：为内部工具自动生成 API 说明；浏览陌生代码接口。\n\n上手条件与注意事项：Python 3.10+；会导入模块，注意导入副作用。\n\n核验依据：https://github.com/mitmproxy/pdoc（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "pydoc-markdown",
+    "repo": "NiklasRosenstein/pydoc-markdown",
+    "description": "静态 Python API 文档提取",
+    "category": "Python",
+    "first_seen": "2026-12-24",
+    "overview": "静态解析 Python 源码和 docstring，输出适于文档网站的 Markdown。",
+    "features": [
+      "无需导入模块",
+      "文档字符串解析",
+      "静态网站集成"
+    ],
+    "use_cases": [
+      "为有运行副作用的软件提取文档",
+      "自动文档构建"
+    ],
+    "requirements": "Python 3.10+；项目维护为尽力维护，使用前确认兼容性",
+    "report_text": "【历史候选补录，非原周报原文】静态解析 Python 源码和 docstring，输出适于文档网站的 Markdown。\n\n主要功能：无需导入模块；文档字符串解析；静态网站集成。\n\n实际使用场景：为有运行副作用的软件提取文档；自动文档构建。\n\n上手条件与注意事项：Python 3.10+；项目维护为尽力维护，使用前确认兼容性。\n\n核验依据：https://github.com/NiklasRosenstein/pydoc-markdown（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
+  },
+  {
+    "name": "Zensical",
+    "repo": "zensical/zensical",
+    "description": "现代 Markdown 静态文档网站",
+    "category": "开发工具",
+    "first_seen": "2026-12-24",
+    "overview": "Material for MkDocs 团队开发的文档站生成工具。",
+    "features": [
+      "Markdown 内容",
+      "搜索",
+      "可定制站点"
+    ],
+    "use_cases": [
+      "构建项目手册",
+      "发布个人技术知识库"
+    ],
+    "requirements": "按官方文档安装；迁移前核对 MkDocs 插件兼容性",
+    "report_text": "【历史候选补录，非原周报原文】Material for MkDocs 团队开发的文档站生成工具。\n\n主要功能：Markdown 内容；搜索；可定制站点。\n\n实际使用场景：构建项目手册；发布个人技术知识库。\n\n上手条件与注意事项：按官方文档安装；迁移前核对 MkDocs 插件兼容性。\n\n核验依据：https://github.com/zensical/zensical（2026-12-25）。历史原文未完整取得，未伪造原文。",
+    "report_source": "2026-12-24 周报候选记录；2026-12-25 根据公开项目资料核验补录（非历史周报原文）"
   }
 ]
